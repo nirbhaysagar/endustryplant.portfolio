@@ -1270,6 +1270,30 @@
                 margin-top: 25px
             }
         }
+
+        .hover-image-reveal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 320px;
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            pointer-events: none;
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0.8);
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            z-index: 100;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        .hover-image-reveal.active {
+            opacity: 1;
+            transform: translate(-50%, -50%) scale(1);
+        }
+        .capability-item {
+            cursor: pointer;
+        }
     </style>
 </head>
 
@@ -1303,7 +1327,7 @@
             </h1>
             <p class="hero-copy reveal">
                 From high-converting ecommerce stores to brand websites, platforms and digital products —
-                we turn ambitious ideas into considered experiences built to perform.
+                we turn ambitious ideas into considered experiences built to perform. We also have a proven track record doing ads for Leqads, driving customer acquisition across all their ecommerce websites.
             </p>
             <div class="hero-actions reveal">
                 <a class="button button-dark" href="#work">Explore selected work <span>↓</span></a>
@@ -1598,23 +1622,23 @@
         <section id="capabilities" class="capabilities section">
             <div class="eyebrow">WHAT WE BRING TO THE TABLE</div>
             <div class="capability-list">
-                <div class="capability-item"><span>01</span>
+                <div class="capability-item" data-image="images/scribble_website_1786998341454.jpg"><span>01</span>
                     <h3>Website<br><em>Building</em></h3>
                     <p>Custom, responsive websites engineered around your brand, audience and next business move.</p>
                 </div>
-                <div class="capability-item"><span>02</span>
+                <div class="capability-item" data-image="images/scribble_ecommerce_1786998352200.jpg"><span>02</span>
                     <h3>Ecommerce<br><em>Systems</em></h3>
                     <p>Storefronts, product journeys, Shopify and custom commerce experiences designed to convert.</p>
                 </div>
-                <div class="capability-item"><span>03</span>
+                <div class="capability-item" data-image="images/scribble_uiux_1786998362474.jpg"><span>03</span>
                     <h3>UI/UX &<br><em>Product Design</em></h3>
                     <p>Clear information architecture and interfaces that make complex experiences feel obvious.</p>
                 </div>
-                <div class="capability-item"><span>04</span>
+                <div class="capability-item" data-image="images/scribble_webapps_1786998372470.jpg"><span>04</span>
                     <h3>Web Apps &<br><em>Automation</em></h3>
                     <p>Full-stack products, integrations and workflows that reduce manual work and create leverage.</p>
                 </div>
-                <div class="capability-item"><span>05</span>
+                <div class="capability-item" data-image="images/scribble_seo_1786998385494.jpg"><span>05</span>
                     <h3>SEO &<br><em>Growth</em></h3>
                     <p>Technical foundations, search visibility, analytics and digital strategy connected to business
                         outcomes.</p>
@@ -1657,7 +1681,7 @@
             <h2>Good work should make<br>the next <em>yes</em> easier.</h2>
             <p>If your website is only “present online”, it is leaving work on the table. Let's build something clearer,
                 sharper and made to move your business forward.</p>
-            <a class="button button-light" href="mailto:hello@endustryplant.agency">Start a conversation
+            <a class="button button-light" href="https://wa.me/919548691732" target="_blank" rel="noopener">Start a conversation
                 <span>↗</span></a>
             <div class="closing-foot">
                 <span>ENDUSTRY PLANT</span>
@@ -1683,6 +1707,27 @@
         const toggle = document.querySelector(".menu-toggle");
         if (toggle) toggle.addEventListener("click", () => { const open = toggle.getAttribute("aria-expanded") === "true"; toggle.setAttribute("aria-expanded", String(!open)); document.body.classList.toggle("menu-open", !open); });
 
+        // Hover image reveal logic
+        const hoverReveal = document.createElement("div");
+        hoverReveal.className = "hover-image-reveal";
+        document.body.appendChild(hoverReveal);
+
+        document.querySelectorAll(".capability-item").forEach(item => {
+            item.addEventListener("mouseenter", (e) => {
+                const img = item.getAttribute("data-image");
+                if(img) {
+                    hoverReveal.style.backgroundImage = `url(${img})`;
+                    hoverReveal.classList.add("active");
+                }
+            });
+            item.addEventListener("mousemove", (e) => {
+                hoverReveal.style.left = e.clientX + "px";
+                hoverReveal.style.top = e.clientY + "px";
+            });
+            item.addEventListener("mouseleave", () => {
+                hoverReveal.classList.remove("active");
+            });
+        });
     </script>
 </body>
 
