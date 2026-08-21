@@ -191,7 +191,7 @@
 
         .hero-copy {
             max-width: 610px;
-            font: 13px/1.8 "DM Mono";
+            font: 16px/1.8 "DM Mono";
             color: #000;
             margin: 28px auto
         }
@@ -207,19 +207,24 @@
             align-items: center;
             gap: 12px;
             text-decoration: none;
-            padding: 14px 18px;
+            padding: 16px 28px;
             border-radius: 999px;
-            font: 10px "DM Mono";
-            transition: .3s
+            font: 500 12px "DM Mono";
+            text-transform: uppercase;
+            letter-spacing: .05em;
+            transition: all .3s cubic-bezier(.4, 0, .2, 1);
+            box-shadow: 0 4px 14px rgba(0,0,0,0.1);
         }
 
         .button-dark {
             background: #111;
-            color: #fff
+            color: #fff;
+            border: 1px solid #111;
         }
 
         .button:hover {
-            transform: translateY(-2px)
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
         }
 
         .text-link {
@@ -271,12 +276,12 @@
         }
 
         .proof-strip strong {
-            font: 500 24px "Instrument Serif"
+            font: 500 32px "Instrument Serif"
         }
 
         .proof-strip span,
         .proof-strip p {
-            font: 11px/1.5 "DM Mono";
+            font: 14px/1.5 "DM Mono";
             color: #000;
             margin: 0
         }
@@ -320,20 +325,23 @@
 
         .filter {
             border: 1px solid var(--line);
-            background: transparent;
+            background: rgba(255, 255, 255, 0.4);
             border-radius: 999px;
-            padding: 10px 16px;
-            font: 11px "DM Mono";
+            padding: 12px 20px;
+            font: 500 14px "DM Mono";
             color: #000;
             cursor: pointer;
-            transition: all 0.3s ease;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
         }
 
         .filter.active,
         .filter:hover {
             background: #111;
             color: #fff;
-            border-color: #111
+            border-color: #111;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
         }
 
         .filter span {
@@ -1030,7 +1038,7 @@
 
         .closing>p {
             max-width: 540px;
-            font: 11px/1.8 "DM Mono";
+            font: 14px/1.8 "DM Mono";
             color: #aaa;
             margin: 30px 0
         }
@@ -1046,7 +1054,7 @@
             margin-top: 110px;
             padding-top: 20px;
             border-top: 1px solid rgba(255, 255, 255, .15);
-            font: 9px "DM Mono";
+            font: 12px "DM Mono";
             color: #aaa
         }
 
@@ -1107,7 +1115,7 @@
             }
 
             .hero-copy {
-                font-size: 10px
+                font-size: 13px
             }
 
             .hero-actions {
@@ -1247,7 +1255,8 @@
             }
 
             .filter {
-                font-size: 8px
+                font-size: 11px;
+                padding: 10px 14px;
             }
 
             .spa-copy {
@@ -1338,7 +1347,6 @@
             </p>
             <div class="hero-actions reveal">
                 <a class="button button-dark" href="#work">Explore selected work <span>↓</span></a>
-                <a class="text-link" href="#contact">Have a project in mind? <span>↗</span></a>
             </div>
 
             <div class="hero-orbit orbit-a" aria-hidden="true">
