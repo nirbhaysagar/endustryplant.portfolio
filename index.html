@@ -396,8 +396,15 @@
             object-position: left center;
         }
 
-        .project-visual.yong .project-img {
+        .project-visual.yong .project-img,
+        .project-visual.orbit .project-img,
+        .project-visual.agenttrace .project-img,
+        .project-visual.forion .project-img {
             object-fit: contain;
+        }
+
+        .project-visual.orbit, .project-visual.agenttrace, .project-visual.forion {
+            background: #111;
         }
 
         .visual-label {
@@ -1373,15 +1380,77 @@
             </div>
 
             <div class="filters" role="tablist" aria-label="Filter projects">
-                <button class="filter active" data-filter="all">All work <span>14</span></button>
+                <button class="filter active" data-filter="all">All work <span>17</span></button>
                 <button class="filter" data-filter="ecommerce">Ecommerce</button>
                 <button class="filter" data-filter="website">Websites</button>
                 <button class="filter" data-filter="platform">Platforms</button>
+                <button class="filter" data-filter="saas">SaaS</button>
+                <button class="filter" data-filter="seo">SEO</button>
                 <button class="filter" data-filter="ongoing">Ongoing</button>
             </div>
 
             <div class="project-grid">
-                                <article class="project-card" data-category="ecommerce">
+                <article class="project-card" data-category="saas">
+                    <a href="https://orbit.forion.dev/" target="_blank" rel="noopener" class="project-link">
+                        <div class="project-visual orbit">
+                                <img src="images/orbit.png" alt="Orbit Screenshot" class="project-img">
+                            </div>
+                        <div class="project-info">
+                            <div class="info-top">
+                                <h3>Orbit</h3>
+                                <p>A modern SaaS dashboard experience with vibrant glowing colors and clear performance overview.</p>
+                            </div>
+                            <div class="info-bottom">
+                                <div class="project-meta">
+                                    <span>SAAS</span><span>DASHBOARD</span>
+                                </div>
+                                <span class="explore-btn">Explore</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="project-card" data-category="saas">
+                    <a href="https://agnettrace.vercel.app" target="_blank" rel="noopener" class="project-link">
+                        <div class="project-visual agenttrace">
+                                <img src="images/agnettrace.png" alt="AgentTrace Screenshot" class="project-img">
+                            </div>
+                        <div class="project-info">
+                            <div class="info-top">
+                                <h3>AgentTrace</h3>
+                                <p>A clean, data-visualized interface for AI tracing and system overview, prioritizing metrics.</p>
+                            </div>
+                            <div class="info-bottom">
+                                <div class="project-meta">
+                                    <span>SAAS</span><span>AI TRACING</span>
+                                </div>
+                                <span class="explore-btn">Explore</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <article class="project-card" data-category="website seo">
+                    <a href="https://forion.ai/" target="_blank" rel="noopener" class="project-link">
+                        <div class="project-visual forion">
+                                <img src="images/forion.png" alt="Forion Screenshot" class="project-img">
+                            </div>
+                        <div class="project-info">
+                            <div class="info-top">
+                                <h3>Forion</h3>
+                                <p>A futuristic, sleek AI landing page built to empower enterprise automation and scale.</p>
+                            </div>
+                            <div class="info-bottom">
+                                <div class="project-meta">
+                                    <span>WEBSITE</span><span>AI</span>
+                                </div>
+                                <span class="explore-btn">Explore</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                                <article class="project-card" data-category="ecommerce seo">
                     <a href="https://islandrangoli.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual rangoli">
                                 <img src="images/islandrangoli.png" alt="Island Rangoli Screenshot" class="project-img">
@@ -1402,7 +1471,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce">
+                                <article class="project-card" data-category="ecommerce seo">
                     <a href="https://www.crunchyfashion.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual fashion">
                                 <img src="images/crunchyfashion.png" alt="Crunchy Fashion Screenshot" class="project-img">
@@ -1423,7 +1492,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce">
+                                <article class="project-card" data-category="ecommerce seo">
                     <a href="https://www.chockriti.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual choco">
                                 <img src="images/chockriti.png" alt="Chockriti Screenshot" class="project-img">
@@ -1444,7 +1513,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website ongoing">
+                                <article class="project-card" data-category="website ongoing seo">
                     <a href="https://allindiantensile.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual tensile">
                                 <img src="images/allindiantensile.png" alt="All Indian Tensile Screenshot" class="project-img">
@@ -1465,7 +1534,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website">
+                                <article class="project-card" data-category="website seo">
                     <a href="https://triptrekholiday.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual travel">
                                 <img src="images/triptrekholiday.png" alt="Trip Trek Holiday Screenshot" class="project-img">
@@ -1488,7 +1557,7 @@
 
 
 
-                                <article class="project-card" data-category="website">
+                                <article class="project-card" data-category="website seo">
                     <a href="https://santaindia.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual santa">
                                 <img src="images/santaindia.png" alt="Santa India Screenshot" class="project-img">
@@ -1509,7 +1578,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website">
+                                <article class="project-card" data-category="website seo">
                     <a href="https://luxurydelhispa.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual spa">
                                 <img src="images/luxurydelhispa.png" alt="Luxury Delhi Spa Screenshot" class="project-img">
@@ -1530,7 +1599,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website">
+                                <article class="project-card" data-category="website seo">
                     <a href="https://www.memorymiles.net/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual memory">
                                 <img src="images/memorymiles.png" alt="Memory Miles Screenshot" class="project-img">
@@ -1551,7 +1620,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website">
+                                <article class="project-card" data-category="website seo">
                     <a href="https://she-foundation-ngo.vercel.app/" target="_blank" rel="noopener"
                         class="project-link">
                         <div class="project-visual ngo">
@@ -1573,7 +1642,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce">
+                                <article class="project-card" data-category="ecommerce seo">
                     <a href="https://yonkx.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual yong">
                                 <img src="images/yonkx.png" alt="Yonkx Screenshot" class="project-img">
@@ -1594,7 +1663,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce">
+                                <article class="project-card" data-category="ecommerce seo">
                     <a href="https://luxova.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual luxova">
                                 <img src="images/luxova.png" alt="Luxova Screenshot" class="project-img">
