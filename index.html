@@ -222,6 +222,17 @@
             border: 1px solid #111;
         }
 
+        .button-accent {
+            background: #0b24e6;
+            color: #fff;
+            border: 1px solid #0b24e6;
+        }
+
+        .button-accent:hover {
+            background: #0719a3;
+            border-color: #0719a3;
+        }
+
         .button:hover {
             transform: translateY(-4px);
             box-shadow: 0 8px 24px rgba(0,0,0,0.15);
@@ -945,6 +956,44 @@
             margin-bottom: 35px;
         }
 
+        .ads-kpi-strip {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 35px;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            padding: 24px 0;
+        }
+
+        .kpi-card {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            padding: 0 16px;
+            border-right: 1px solid var(--line);
+        }
+
+        .kpi-card:last-child {
+            border-right: 0;
+        }
+
+        .kpi-number {
+            font: 700 36px/1 "Manrope", sans-serif;
+            color: #0b24e6;
+            letter-spacing: -0.03em;
+        }
+
+        .kpi-label {
+            font: 600 13px "Manrope", sans-serif;
+            color: #111;
+        }
+
+        .kpi-sub {
+            font: 11px "DM Mono", monospace;
+            color: #666;
+        }
+
         .ad-filters {
             display: flex;
             gap: 10px;
@@ -1541,6 +1590,15 @@
                 gap: 20px;
             }
 
+            .ads-kpi-strip {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .kpi-card:nth-child(2) {
+                border-right: 0;
+            }
+
             .ad-card-header {
                 flex-direction: column;
                 align-items: flex-start;
@@ -1594,6 +1652,24 @@
                 padding: 10px 14px;
             }
 
+            .ads-kpi-strip {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .kpi-card {
+                border-right: 0;
+                border-bottom: 1px solid var(--line);
+                padding-bottom: 14px;
+                padding-left: 0;
+                padding-right: 0;
+            }
+
+            .kpi-card:last-child {
+                border-bottom: 0;
+                padding-bottom: 0;
+            }
+
             .spa-copy {
                 font-size: 50px
             }
@@ -1620,6 +1696,54 @@
             .process-grid h3 {
                 margin-top: 25px
             }
+        }
+
+        .mobile-nav-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(233, 232, 226, 0.98);
+            backdrop-filter: blur(16px);
+            z-index: 99;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body.menu-open .mobile-nav-overlay {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .mobile-nav-inner {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            text-align: center;
+            width: 85%;
+            max-width: 360px;
+        }
+
+        .mobile-nav-link {
+            font: 500 24px/1.2 "Instrument Serif", serif;
+            color: #111;
+            text-decoration: none;
+            padding: 12px;
+            border-bottom: 1px solid var(--line);
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+        .mobile-nav-link.accent-link {
+            color: #0b24e6;
+            font-weight: 700;
+        }
+
+        .mobile-nav-link:hover,
+        .mobile-nav-link:active {
+            color: #0b24e6;
+            transform: translateX(4px);
         }
 
         .hover-image-reveal {
@@ -1652,6 +1776,16 @@
     <div class="cursor-glow" aria-hidden="true"></div>
     <div class="grain" aria-hidden="true"></div>
 
+    <div class="mobile-nav-overlay" id="mobileNav" aria-hidden="true">
+        <div class="mobile-nav-inner">
+            <a class="mobile-nav-link" href="#work">01. Selected Work</a>
+            <a class="mobile-nav-link accent-link" href="#ads">02. Paid Ads & Performance</a>
+            <a class="mobile-nav-link" href="#capabilities">03. Capabilities</a>
+            <a class="mobile-nav-link" href="#process">04. Process</a>
+            <a class="mobile-nav-link" href="#contact">05. Start a Project ↗</a>
+        </div>
+    </div>
+
     <header class="site-header">
         <a class="brand" href="#top" aria-label="Endustry Plant home">
             <span class="brand-mark"></span>
@@ -1683,6 +1817,7 @@
             </p>
             <div class="hero-actions reveal">
                 <a class="button button-dark" href="#work">Explore selected work <span>↓</span></a>
+                <a class="button button-accent" href="#ads">View Ad Campaigns & Data <span>↗</span></a>
             </div>
 
             <div class="hero-orbit orbit-a" aria-hidden="true">
@@ -1708,6 +1843,7 @@
 
         <section class="proof-strip section">
             <div><strong>14+</strong><span>digital projects</span></div>
+            <div><strong>4.8x+</strong><span>peak ad ROAS</span></div>
             <div><strong>06</strong><span>core capabilities</span></div>
             <div><strong>01</strong><span>team, end-to-end</span></div>
             <p>Different industries. Different audiences. One standard: make the experience earn its place.</p>
@@ -2040,6 +2176,29 @@
                     <h2>Campaigns built to<br><em>acquire, scale & convert.</em></h2>
                 </div>
                 <p>Creative strategy combined with rigorous media buying. From viral short-form video hooks to high-ticket lead generation funnels and Shopify catalog scaling, we engineer ads that move business metrics.</p>
+            </div>
+
+            <div class="ads-kpi-strip">
+                <div class="kpi-card">
+                    <span class="kpi-number">5.1x</span>
+                    <span class="kpi-label">Peak ROAS Scaled</span>
+                    <span class="kpi-sub">Advantage+ & DPA Catalogs</span>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-number">₹180</span>
+                    <span class="kpi-label">Lowest Cost / Lead</span>
+                    <span class="kpi-sub">Direct WhatsApp Lead Funnels</span>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-number">72%</span>
+                    <span class="kpi-label">3-Sec Hook Rate</span>
+                    <span class="kpi-sub">Short-Form Motion & Reels</span>
+                </div>
+                <div class="kpi-card">
+                    <span class="kpi-number">₹10M+</span>
+                    <span class="kpi-label">Ad Volume Managed</span>
+                    <span class="kpi-sub">Meta, Google PMax & Search</span>
+                </div>
             </div>
 
             <div class="ad-filters" role="tablist" aria-label="Filter ad campaigns">
@@ -2520,7 +2679,20 @@
 
         document.getElementById("year").textContent = new Date().getFullYear();
         const toggle = document.querySelector(".menu-toggle");
-        if (toggle) toggle.addEventListener("click", () => { const open = toggle.getAttribute("aria-expanded") === "true"; toggle.setAttribute("aria-expanded", String(!open)); document.body.classList.toggle("menu-open", !open); });
+        if (toggle) {
+            toggle.addEventListener("click", () => {
+                const open = toggle.getAttribute("aria-expanded") === "true";
+                toggle.setAttribute("aria-expanded", String(!open));
+                document.body.classList.toggle("menu-open", !open);
+            });
+        }
+
+        document.querySelectorAll(".mobile-nav-link").forEach(link => {
+            link.addEventListener("click", () => {
+                if (toggle) toggle.setAttribute("aria-expanded", "false");
+                document.body.classList.remove("menu-open");
+            });
+        });
 
         // Hover image reveal logic
         const hoverReveal = document.createElement("div");
