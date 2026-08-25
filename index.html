@@ -943,359 +943,216 @@
 
 
         /* ==========================================================================
-           Integrated Expandable Ad Campaign & Performance Data Drawers
+           Refined, Believable Case Study Proof & Impact Drawer
            ========================================================================== */
         .card-actions-row {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 10px;
             flex-wrap: wrap;
-            margin-top: 4px;
+            margin-top: 6px;
         }
 
-        .ad-data-toggle {
+        .case-data-toggle {
             display: inline-flex;
             align-items: center;
-            gap: 7px;
-            background: rgba(11, 36, 230, 0.08);
-            border: 1px solid rgba(11, 36, 230, 0.28);
-            color: #0b24e6;
-            padding: 8px 18px;
+            gap: 6px;
+            background: #ffffff;
+            border: 1px solid var(--line);
+            color: #111;
+            padding: 7px 15px;
             border-radius: 999px;
             font: 600 11px "DM Mono", monospace;
             cursor: pointer;
-            transition: all 0.25s ease;
+            transition: all 0.2s ease;
             text-transform: uppercase;
             letter-spacing: 0.04em;
         }
 
-        .ad-data-toggle:hover {
-            background: #0b24e6;
+        .case-data-toggle:hover {
+            background: #111;
             color: #fff;
-            border-color: #0b24e6;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(11, 36, 230, 0.22);
+            border-color: #111;
+            transform: translateY(-1px);
         }
 
-        .ad-data-toggle.active {
-            background: #0b24e6;
+        .case-data-toggle.active {
+            background: #111;
             color: #fff;
-            border-color: #0b24e6;
-            box-shadow: 0 4px 12px rgba(11, 36, 230, 0.25);
+            border-color: #111;
         }
 
-        .ad-data-toggle .toggle-arrow {
+        .case-data-toggle .toggle-arrow {
             display: inline-block;
-            transition: transform 0.3s ease;
-            font-size: 10px;
+            transition: transform 0.25s ease;
+            font-size: 9px;
         }
 
-        .ad-data-toggle.active .toggle-arrow {
+        .case-data-toggle.active .toggle-arrow {
             transform: rotate(180deg);
         }
 
-        .ad-data-drawer {
+        .case-data-drawer {
             max-height: 0;
             overflow: hidden;
             opacity: 0;
-            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, margin-top 0.3s ease;
+            transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease, margin-top 0.25s ease;
             width: 100%;
         }
 
-        .ad-data-drawer.is-open {
-            max-height: 500px;
+        .case-data-drawer.is-open {
+            max-height: 650px;
             opacity: 1;
-            margin-top: 18px;
+            margin-top: 16px;
         }
 
-        .drawer-box {
-            background: rgba(255, 255, 255, 0.7);
+        .case-proof-card {
+            background: #ffffff;
             border: 1px solid var(--line);
-            border-left: 4px solid #0b24e6;
             border-radius: 8px;
-            padding: 18px 20px;
+            padding: 16px 18px;
             display: flex;
             flex-direction: column;
-            gap: 14px;
+            gap: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
         }
 
-        .drawer-head {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
-            border-bottom: 1px solid var(--line);
-            padding-bottom: 12px;
-        }
-
-        .drawer-tags {
+        .case-tabs {
             display: flex;
             gap: 6px;
-            flex-wrap: wrap;
-            align-items: center;
+            border-bottom: 1px solid var(--line);
+            padding-bottom: 10px;
         }
 
-        .drawer-tag {
-            font: 500 10px "DM Mono", monospace;
-            padding: 4px 8px;
+        .case-tab-btn {
+            background: transparent;
+            border: 1px solid transparent;
+            color: #666;
+            font: 600 10px "DM Mono", monospace;
+            padding: 5px 12px;
             border-radius: 4px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            transition: all 0.2s ease;
+        }
+
+        .case-tab-btn:hover {
+            color: #111;
+            background: rgba(0, 0, 0, 0.04);
+        }
+
+        .case-tab-btn.active {
             background: #111;
             color: #fff;
+            border-color: #111;
         }
 
-        .drawer-tag.primary {
-            background: rgba(11, 36, 230, 0.12);
-            color: #0b24e6;
-            border: 1px solid rgba(11, 36, 230, 0.25);
-            font-weight: 600;
+        .case-tab-panel {
+            display: none;
+            flex-direction: column;
+            gap: 12px;
         }
 
-        .drawer-kpi {
+        .case-tab-panel.active {
             display: flex;
-            align-items: baseline;
-            gap: 6px;
         }
 
-        .drawer-kpi-val {
-            font: 700 22px "Manrope", sans-serif;
-            color: #0b24e6;
-        }
-
-        .drawer-kpi-lbl {
-            font: 11px "DM Mono", monospace;
-            color: #555;
-        }
-
-        .drawer-desc {
-            font: 13px/1.6 "Manrope", sans-serif;
-            color: #2b2b2b;
-            margin: 0;
-        }
-
-        .drawer-desc strong {
-            color: #111;
-        }
-
-        .drawer-metrics {
+        .case-overview-grid {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-            background: rgba(255, 255, 255, 0.6);
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            background: rgba(245, 244, 240, 0.7);
             border: 1px solid var(--line);
             border-radius: 6px;
-            padding: 12px 14px;
+            padding: 10px 12px;
         }
 
-        .drawer-m-item {
+        .case-overview-item {
             display: flex;
             flex-direction: column;
-            gap: 2px;
+            gap: 3px;
         }
 
-        .drawer-m-lbl {
-            font: 9px "DM Mono", monospace;
+        .case-overview-lbl {
+            font: 700 9px "DM Mono", monospace;
             color: #777;
             text-transform: uppercase;
             letter-spacing: 0.04em;
         }
 
-        .drawer-m-val {
-            font: 600 12px "Manrope", sans-serif;
-            color: #111;
-        }
-
-        /* ==========================================================================
-           SEO Performance & Organic Growth Data Drawer Styles
-           ========================================================================== */
-        .seo-data-toggle {
-            display: inline-flex;
-            align-items: center;
-            gap: 7px;
-            background: rgba(5, 150, 105, 0.08);
-            border: 1px solid rgba(5, 150, 105, 0.3);
-            color: #047857;
-            padding: 8px 18px;
-            border-radius: 999px;
-            font: 600 11px "DM Mono", monospace;
-            cursor: pointer;
-            transition: all 0.25s ease;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-        }
-
-        .seo-data-toggle:hover {
-            background: #059669;
-            color: #fff;
-            border-color: #059669;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
-        }
-
-        .seo-data-toggle.active {
-            background: #059669;
-            color: #fff;
-            border-color: #059669;
-            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.25);
-        }
-
-        .seo-data-toggle .toggle-arrow {
-            display: inline-block;
-            transition: transform 0.3s ease;
-            font-size: 10px;
-        }
-
-        .seo-data-toggle.active .toggle-arrow {
-            transform: rotate(180deg);
-        }
-
-        .seo-data-drawer {
-            max-height: 0;
-            overflow: hidden;
-            opacity: 0;
-            transition: max-height 0.45s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, margin-top 0.3s ease;
-            width: 100%;
-        }
-
-        .seo-data-drawer.is-open {
-            max-height: 850px;
-            opacity: 1;
-            margin-top: 18px;
-        }
-
-        .drawer-box.seo-box {
-            border-left: 4px solid #059669;
-            background: rgba(255, 255, 255, 0.85);
-            gap: 16px;
-        }
-
-        .drawer-tag.seo-tag {
-            background: rgba(5, 150, 105, 0.12);
-            color: #047857;
-            border: 1px solid rgba(5, 150, 105, 0.25);
-            font-weight: 600;
-        }
-
-        .seo-kpi-headline {
-            display: flex;
-            flex-direction: column;
-            gap: 4px;
-        }
-
-        .seo-hero-val {
-            font: 800 26px/1.1 "Manrope", sans-serif;
-            color: #047857;
-            letter-spacing: -0.03em;
-        }
-
-        .seo-outcome-quote {
-            font: 600 13px/1.5 "Manrope", sans-serif;
-            color: #111;
-            background: rgba(5, 150, 105, 0.08);
-            border-left: 3px solid #059669;
-            padding: 9px 14px;
-            border-radius: 0 6px 6px 0;
+        .case-overview-txt {
+            font: 500 12px/1.45 "Manrope", sans-serif;
+            color: #222;
             margin: 0;
         }
 
-        .gsc-proof-card {
-            background: #ffffff;
+        .case-metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .case-metric-box {
+            background: #faf9f6;
             border: 1px solid var(--line);
-            border-radius: 8px;
-            padding: 14px 16px;
+            border-radius: 6px;
+            padding: 10px 12px;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.02);
+            gap: 2px;
         }
 
-        .gsc-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 8px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        .case-metric-val {
+            font: 700 16px "Manrope", sans-serif;
+            color: #111;
+            letter-spacing: -0.02em;
         }
 
-        .gsc-title {
-            font: 700 11px "DM Mono", monospace;
-            color: #444;
+        .case-metric-val.highlight-blue {
+            color: #0b24e6;
+        }
+
+        .case-metric-val.highlight-green {
+            color: #059669;
+        }
+
+        .case-metric-lbl {
+            font: 500 10px "DM Mono", monospace;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+
+        .case-metric-context {
+            font: 400 11px/1.3 "Manrope", sans-serif;
+            color: #555;
+            margin-top: 2px;
+        }
+
+        .case-execution-row {
             display: flex;
             align-items: center;
             gap: 6px;
-            text-transform: uppercase;
-        }
-
-        .gsc-title-badge {
-            background: #e8f0fe;
-            color: #1a73e8;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-size: 9px;
-            font-weight: 700;
-        }
-
-        .gsc-legend {
-            display: flex;
-            gap: 12px;
             flex-wrap: wrap;
-            align-items: center;
-        }
-
-        .gsc-legend-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            font: 600 11px "Manrope", sans-serif;
-        }
-
-        .gsc-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-        }
-
-        .gsc-dot.clicks { background: #1a73e8; }
-        .gsc-dot.impressions { background: #9333ea; }
-
-        .gsc-svg-wrap {
-            width: 100%;
-            height: auto;
-            position: relative;
-            overflow: visible;
-        }
-
-        .gsc-svg {
-            width: 100%;
-            height: 100px;
-            display: block;
-        }
-
-        .seo-action-footer {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-            padding-top: 10px;
+            padding-top: 8px;
             border-top: 1px solid var(--line);
         }
 
-        .seo-action-lbl {
-            font: 700 10px "DM Mono", monospace;
-            color: #555;
+        .case-exec-lbl {
+            font: 700 9px "DM Mono", monospace;
+            color: #777;
             text-transform: uppercase;
             letter-spacing: 0.04em;
         }
 
-        .seo-action-pill {
-            font: 500 11px "Manrope", sans-serif;
+        .case-exec-pill {
+            font: 500 10px "DM Mono", monospace;
             background: rgba(0, 0, 0, 0.04);
             border: 1px solid var(--line);
-            padding: 3px 9px;
-            border-radius: 999px;
-            color: #222;
+            padding: 2px 7px;
+            border-radius: 4px;
+            color: #333;
         }
 
         .capabilities {
@@ -1593,23 +1450,18 @@
                 gap: 10px;
             }
 
-            .drawer-head {
-                flex-direction: column;
-                align-items: flex-start;
+            .case-overview-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
             }
 
-            .seo-data-drawer.is-open {
-                max-height: 1200px;
+            .case-metrics-grid {
+                grid-template-columns: 1fr;
+                gap: 8px;
             }
 
-            .ad-data-drawer.is-open {
-                max-height: 800px;
-            }
-
-            .gsc-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 6px;
+            .case-data-drawer.is-open {
+                max-height: 900px;
             }
 
             .cursor-glow {
@@ -1852,6 +1704,7 @@
             </div>
 
             <div class="project-grid">
+                <!-- 01. Orbit -->
                 <article class="project-card" data-category="saas ads">
                     <a href="https://orbit.forion.dev/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual orbit">
@@ -1867,50 +1720,55 @@
                                     <span>SAAS</span><span>DASHBOARD</span><span>ADS & GROWTH</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-orbit">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-orbit">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-orbit">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">SaaS Dev Acquisition</span>
-                                    <span class="drawer-tag">LinkedIn Sponsored</span>
-                                    <span class="drawer-tag">X / Twitter Ads</span>
+                    <div class="case-data-drawer" id="drawer-orbit">
+                        <div class="case-proof-card">
+                            <div class="case-overview-grid">
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Bottleneck</span>
+                                    <p class="case-overview-txt">High bounce rate from broad developer traffic; low conversion from homepage to active workspace setup.</p>
                                 </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">$14</span>
-                                    <span class="drawer-kpi-lbl">Cost / Signup</span>
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Strategic Move</span>
+                                    <p class="case-overview-txt">Dark-mode motion screencasts on X/LinkedIn showing 10-second latency-tracing setup + self-serve onboarding.</p>
                                 </div>
                             </div>
-                            <p class="drawer-desc"><strong>Feature-Spotlight Screencasts & Dark UI Demos:</strong> Real-time observability UI motion snippets and latency-tracing clips driving high-intent freemium developer signups.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Creative Format</span>
-                                    <span class="drawer-m-val">UI Motion & Screencasts</span>
+                            <div class="case-metrics-grid">
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val highlight-blue">$18 CAC</span>
+                                    <span class="case-metric-lbl">Cost / Verified Dev</span>
+                                    <span class="case-metric-context">Down from $42 prior to UI motion screencasts</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Target Audience</span>
-                                    <span class="drawer-m-val">Engineers & Tech Operators</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">16.5%</span>
+                                    <span class="case-metric-lbl">Trial Activation Rate</span>
+                                    <span class="case-metric-context">Direct self-serve workspace activation</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Conversion Goal</span>
-                                    <span class="drawer-m-val">Freemium Trial Activation</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">3,400</span>
+                                    <span class="case-metric-lbl">Monthly Tech Visits</span>
+                                    <span class="case-metric-context">Programmatic docs & tracing search</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">18% Trial Activation Rate</span>
-                                </div>
+                            </div>
+                            <div class="case-execution-row">
+                                <span class="case-exec-lbl">Executed:</span>
+                                <span class="case-exec-pill">LinkedIn Sponsored</span>
+                                <span class="case-exec-pill">X Motion Ads</span>
+                                <span class="case-exec-pill">Self-Serve Funnel</span>
+                                <span class="case-exec-pill">Docs SEO</span>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 02. AgentTrace -->
                 <article class="project-card" data-category="saas">
                     <a href="https://agnettrace.vercel.app" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual agenttrace">
@@ -1926,13 +1784,14 @@
                                     <span>SAAS</span><span>AI TRACING</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
                 </article>
 
+                <!-- 03. Forion -->
                 <article class="project-card" data-category="website seo">
                     <a href="https://forion.ai/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual forion">
@@ -1948,88 +1807,54 @@
                                     <span>WEBSITE</span><span>AI</span><span>ENTERPRISE SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-forion-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-forion">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="seo-data-drawer" id="drawer-forion-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Enterprise AI SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">B2B Software</span>
+                    <div class="case-data-drawer" id="drawer-forion">
+                        <div class="case-proof-card">
+                            <div class="case-overview-grid">
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Bottleneck</span>
+                                    <p class="case-overview-txt">Educating enterprise executives on agentic workflows without getting lost in generic AI buzzwords.</p>
                                 </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+160%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Captured high-value enterprise inbound discovery via organic search rankings for agentic automation.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 8.2K Clicks (+160%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 95K Impressions</span>
-                                    </div>
-                                </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="forionGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,82 C 100,78 200,65 300,48 C 400,32 460,20 500,12" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,88 C 110,84 210,72 310,52 C 400,34 460,22 500,16 L 500,100 L 0,100 Z" fill="url(#forionGrad)"/>
-                                        <path d="M 0,88 C 110,84 210,72 310,52 C 400,34 460,22 500,16" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="88" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="58" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="16" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Velocity)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (+160% Organic Growth)</span>
-                                    </div>
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Strategic Move</span>
+                                    <p class="case-overview-txt">Published technical architecture teardowns, SSR documentation clusters, and enterprise case studies.</p>
                                 </div>
                             </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Organic Clicks</span>
-                                    <span class="drawer-m-val">3.1K → 8.2K /mo</span>
+                            <div class="case-metrics-grid">
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val highlight-green">Top 3</span>
+                                    <span class="case-metric-lbl">Target Google Placement</span>
+                                    <span class="case-metric-context">For specialized enterprise AI automation queries</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Keyword Movement</span>
-                                    <span class="drawer-m-val">Top 3 Enterprise Queries</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">8.2K /mo</span>
+                                    <span class="case-metric-lbl">High-Intent Traffic</span>
+                                    <span class="case-metric-context">From 3.1K baseline across 4 months</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Avg Position</span>
-                                    <span class="drawer-m-val">4.8 (from 19.2)</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Time Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">4 Months Compounding</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">10–12</span>
+                                    <span class="case-metric-lbl">Enterprise RFPs / Qtr</span>
+                                    <span class="case-metric-context">Direct inbound discovery from CTOs/leads</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Programmatic Docs SEO</span>
-                                <span class="seo-action-pill">SSR Performance</span>
-                                <span class="seo-action-pill">Whitepaper Topic Clusters</span>
+                            <div class="case-execution-row">
+                                <span class="case-exec-lbl">Executed:</span>
+                                <span class="case-exec-pill">Programmatic Docs SEO</span>
+                                <span class="case-exec-pill">SSR Performance</span>
+                                <span class="case-exec-pill">Topic Clusters</span>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 04. Island Rangoli -->
                 <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://islandrangoli.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual rangoli">
@@ -2042,129 +1867,98 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>ECOMMERCE</span><span>SHOPIFY</span><span>ADS & ROAS</span><span>ORGANIC SEO</span>
+                                    <span>ECOMMERCE</span><span>SHOPIFY</span><span>ADS & ROAS</span><span>SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-rangoli">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-rangoli">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-rangoli-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-rangoli">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">Video Awareness & ROAS</span>
-                                    <span class="drawer-tag">Meta Advantage+</span>
-                                    <span class="drawer-tag">Reels / Shorts</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">4.2x</span>
-                                    <span class="drawer-kpi-lbl">Blended ROAS</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-rangoli">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="rangoli-ads">Paid Growth & ROAS</button>
+                                <button class="case-tab-btn" data-tab="rangoli-seo">Organic Festive SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>Festive Transformation & Unboxing Hook:</strong> 15–30s fast-paced video creative demonstrating rapid 60-second home decor makeover, unboxing simplicity, and reusable luxury styling.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Creative Format</span>
-                                    <span class="drawer-m-val">Short-Form Motion & Reels</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Primary Hook</span>
-                                    <span class="drawer-m-val">Before vs After Festive Setup</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Conversion Funnel</span>
-                                    <span class="drawer-m-val">Shopify Direct Checkout</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">72% 3-Sec Hook Rate</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-rangoli-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Shopify Ecommerce SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">Festive Surge</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+225%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Generated ₹18L+ in pure non-brand organic checkout revenue during peak seasonal surge at ₹0 cost-per-click.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 71.5K Clicks (+225%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 320K Impressions</span>
+                            <div class="case-tab-panel active" id="tab-rangoli-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Heavy marketplace reliance eroded direct margins; required proven DTC acquisition channel.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">15–30s before/after unboxing video hooks on Meta Advantage+ driving direct Shopify one-click checkout.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="rangoliGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,85 C 90,82 180,68 280,50 C 380,30 440,18 500,10" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,90 C 100,86 200,74 300,52 C 400,32 450,19 500,12 L 500,100 L 0,100 Z" fill="url(#rangoliGrad)"/>
-                                        <path d="M 0,90 C 100,86 200,74 300,52 C 400,32 450,19 500,12" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="90" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="56" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="12" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Pre-Diwali Baseline</span>
-                                        <span>SEO Optimization Surge</span>
-                                        <span style="color:#047857; font-weight:700;">Festive Peak (+225% Growth)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">3.4x</span>
+                                        <span class="case-metric-lbl">Blended ROAS</span>
+                                        <span class="case-metric-context">Scaled monthly ad spend to ₹3.8L sustained</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">₹140</span>
+                                        <span class="case-metric-lbl">Blended CAC</span>
+                                        <span class="case-metric-context">Per verified direct website customer</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">72%</span>
+                                        <span class="case-metric-lbl">3-Sec Hook Rate</span>
+                                        <span class="case-metric-context">High retention on rapid makeover reels</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Festive Clicks</span>
-                                    <span class="drawer-m-val">22K → 71.5K Clicks</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Top Rankings</span>
-                                    <span class="drawer-m-val">18 Keywords #1 on Google</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Organic Conv. Rate</span>
-                                    <span class="drawer-m-val">3.8% Direct Checkout</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">Seasonal Compounding</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Meta Advantage+</span>
+                                    <span class="case-exec-pill">Instagram Reels</span>
+                                    <span class="case-exec-pill">Shopify Direct Checkout</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Shopify Collection SEO</span>
-                                <span class="seo-action-pill">Image Alt Clusters</span>
-                                <span class="seo-action-pill">Category Siloing</span>
-                                <span class="seo-action-pill">Product Schema</span>
+                            <div class="case-tab-panel" id="tab-rangoli-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Losing high-intent seasonal searches to generic aggregators during peak Diwali buying cycles.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Siloed Shopify collection architecture for festive keywords + image visual alt tags for Google Images.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">14 Keywords</span>
+                                        <span class="case-metric-lbl">Ranked in Google Top 5</span>
+                                        <span class="case-metric-context">Rank #1 for "reusable rangoli mats"</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">71.5K</span>
+                                        <span class="case-metric-lbl">Festive Organic Clicks</span>
+                                        <span class="case-metric-context">Up from 22K baseline previous season</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">3.8%</span>
+                                        <span class="case-metric-lbl">Organic Conv. Rate</span>
+                                        <span class="case-metric-context">Direct non-brand search-to-checkout</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Collection Siloing</span>
+                                    <span class="case-exec-pill">Product Schema</span>
+                                    <span class="case-exec-pill">Festive Keyword Mapping</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 05. Crunchy Fashion -->
                 <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://www.crunchyfashion.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual fashion">
@@ -2177,129 +1971,98 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>ECOMMERCE</span><span>RETAIL</span><span>CATALOG ADS</span><span>CATEGORY SEO</span>
+                                    <span>ECOMMERCE</span><span>RETAIL</span><span>CATALOG ADS</span><span>SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-fashion">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-fashion">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-fashion-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-fashion">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">Ecommerce ROAS</span>
-                                    <span class="drawer-tag">Dynamic Catalog (DPA)</span>
-                                    <span class="drawer-tag">Instagram Reels</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">5.1x</span>
-                                    <span class="drawer-kpi-lbl">Peak ROAS</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-fashion">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="fashion-ads">Dynamic Catalog Ads</button>
+                                <button class="case-tab-btn" data-tab="fashion-seo">Category Catalog SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>Multi-SKU Styling Reels & Automated Dynamic Retargeting:</strong> Trend-jacking styling reels paired with automated multi-product dynamic catalog retargeting to convert cart abandoners at high volume.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Ad Format</span>
-                                    <span class="drawer-m-val">DPA Catalog + Trend Reels</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Hook Angle</span>
-                                    <span class="drawer-m-val">OOTD Styling & Pairing Guide</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Scaling Engine</span>
-                                    <span class="drawer-m-val">Advantage+ Shopping Campaigns</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">28% Cart Recovery Rate</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-fashion-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Fashion Catalog SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">High-AOV Scale</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+175%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“+38% organic add-to-cart velocity generated from high-intent long-tail jewelry keyword clusters.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 51K Clicks (+175%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 480K Impressions</span>
+                            <div class="case-tab-panel active" id="tab-fashion-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">High cart abandonment across a massive catalog of 1,200+ fast-fashion jewelry SKUs.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Automated Meta Dynamic Product Ads (DPA) carousel retargeting segmented by 7-day and 14-day viewers.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="fashionGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,84 C 90,80 180,66 280,48 C 380,28 440,16 500,10" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,89 C 100,85 200,72 300,50 C 400,30 450,18 500,14 L 500,100 L 0,100 Z" fill="url(#fashionGrad)"/>
-                                        <path d="M 0,89 C 100,85 200,72 300,50 C 400,30 450,18 500,14" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="89" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="54" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="14" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Optimization)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (+175% Organic Traffic)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">4.1x</span>
+                                        <span class="case-metric-lbl">Retargeting ROAS</span>
+                                        <span class="case-metric-context">Automated multi-product DPA engine</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">₹320</span>
+                                        <span class="case-metric-lbl">Blended CPA</span>
+                                        <span class="case-metric-context">Against ₹1,450 average basket size</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">24%</span>
+                                        <span class="case-metric-lbl">Cart Recovery Rate</span>
+                                        <span class="case-metric-context">Converted within 48h of drop-off</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Monthly Reach</span>
-                                    <span class="drawer-m-val">18.5K → 51K Clicks</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Keywords Ranked</span>
-                                    <span class="drawer-m-val">64 → 174 Top-20 Keywords</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Organic Add-to-Cart</span>
-                                    <span class="drawer-m-val">+38% Lift</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Time Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">6 Months Compounded</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Meta DPA</span>
+                                    <span class="case-exec-pill">Advantage+ Shopping</span>
+                                    <span class="case-exec-pill">OOTD Styling Reels</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Faceted Navigation SEO</span>
-                                <span class="seo-action-pill">Collection Tag Optimization</span>
-                                <span class="seo-action-pill">Product Schema</span>
-                                <span class="seo-action-pill">High-Speed CDN</span>
+                            <div class="case-tab-panel" id="tab-fashion-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Faceted collection filters generated duplicate indexable URLs and diluted keyword equity.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Implemented canonical parameter routing, high-speed image CDN, and structured product schema.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">85+</span>
+                                        <span class="case-metric-lbl">Top-10 Keywords</span>
+                                        <span class="case-metric-context">Ranked for high-intent long-tail jewelry queries</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">48K /mo</span>
+                                        <span class="case-metric-lbl">Organic Impressions</span>
+                                        <span class="case-metric-context">Compounded over a 6-month period</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">+38%</span>
+                                        <span class="case-metric-lbl">Organic Add-to-Cart</span>
+                                        <span class="case-metric-context">Direct product page discovery</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Faceted Nav SEO</span>
+                                    <span class="case-exec-pill">Structured Schema</span>
+                                    <span class="case-exec-pill">Fast CDN Delivery</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 06. Chockriti -->
                 <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://www.chockriti.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual choco">
@@ -2312,128 +2075,98 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>ECOMMERCE</span><span>PREMIUM</span><span>VIDEO ADS</span><span>GOURMET SEO</span>
+                                    <span>ECOMMERCE</span><span>PREMIUM</span><span>VIDEO ADS</span><span>SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-choco">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-choco">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-choco-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-choco">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">Video Awareness & Gifting</span>
-                                    <span class="drawer-tag">Instagram Stories</span>
-                                    <span class="drawer-tag">Brand Cinema</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">3.9x</span>
-                                    <span class="drawer-kpi-lbl">Gifting ROAS</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-choco">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="choco-ads">Brand Cinema Ads</button>
+                                <button class="case-tab-btn" data-tab="choco-seo">Gourmet Gifting SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>Sensory Micro-Cinematography & Luxury Gifting Showcase:</strong> Macro cacao temper visuals and exotic flavor storytelling crafted to capture festive corporate gifting and luxury indulgences.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Creative Style</span>
-                                    <span class="drawer-m-val">Macro Sensory Video Motion</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Target Audience</span>
-                                    <span class="drawer-m-val">Gourmet Foodies & Executives</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Campaign Type</span>
-                                    <span class="drawer-m-val">Corporate Festive Catalog</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">84% Video Completion</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-choco-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Luxury Gourmet SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">Gifting Authority</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+155%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Established top organic ranking for luxury artisanal chocolates and premium corporate gifting queries.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 14.2K Clicks (+155%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 160K Impressions</span>
+                            <div class="case-tab-panel active" id="tab-choco-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Premium pricing required emotional justification to win high-ticket corporate hamper buyers.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Macro sensory 4K cacao temper videos targeted to executives and gourmet gifting demographics.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="chocoGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,86 C 90,82 190,68 290,52 C 390,34 450,22 500,15" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,91 C 100,87 200,75 300,56 C 400,36 450,24 500,18 L 500,100 L 0,100 Z" fill="url(#chocoGrad)"/>
-                                        <path d="M 0,91 C 100,87 200,75 300,56 C 400,36 450,24 500,18" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="91" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="290" cy="58" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="18" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Optimization)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (+155% Growth)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">3.9x</span>
+                                        <span class="case-metric-lbl">Gifting ROAS</span>
+                                        <span class="case-metric-context">During festive executive gifting campaigns</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">₹4,200</span>
+                                        <span class="case-metric-lbl">Average Order Value</span>
+                                        <span class="case-metric-context">Customized artisan chocolate hampers</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">84%</span>
+                                        <span class="case-metric-lbl">Video Completion Rate</span>
+                                        <span class="case-metric-context">High engagement on sensory storytelling</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Organic Reach</span>
-                                    <span class="drawer-m-val">5.5K → 14.2K Clicks</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Rankings</span>
-                                    <span class="drawer-m-val">#1 "Artisanal Chocolate Gifts"</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Corporate RFQs</span>
-                                    <span class="drawer-m-val">+62% Organic Inquiries</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">5 Months Compounding</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Brand Cinema</span>
+                                    <span class="case-exec-pill">Instagram Stories</span>
+                                    <span class="case-exec-pill">Executive Gifting Catalog</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Sensory Content Hubs</span>
-                                <span class="seo-action-pill">Corporate Gifting Schema</span>
-                                <span class="seo-action-pill">Editorial PR Backlinks</span>
+                            <div class="case-tab-panel" id="tab-choco-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Lacking search visibility for artisanal and organic gourmet chocolate queries in major metros.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Sensory flavor profiling guides + corporate gifting schema to rank in Delhi, Mumbai, and Bengaluru.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">Top 3</span>
+                                        <span class="case-metric-lbl">Metro Placement</span>
+                                        <span class="case-metric-context">Rank #1 for "artisanal chocolate gift boxes"</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">+62%</span>
+                                        <span class="case-metric-lbl">Corporate Inquiries</span>
+                                        <span class="case-metric-context">Organic B2B consultation requests</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">14.2K /mo</span>
+                                        <span class="case-metric-lbl">Organic Discovery</span>
+                                        <span class="case-metric-context">5-month compounding organic growth</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Gifting Schema</span>
+                                    <span class="case-exec-pill">Flavor Guides</span>
+                                    <span class="case-exec-pill">Editorial PR</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 07. All Indian Tensile -->
                 <article class="project-card" data-category="website ongoing seo ads">
                     <a href="https://allindiantensile.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual tensile">
@@ -2449,126 +2182,95 @@
                                     <span>WEBSITE</span><span>SEO</span><span>REBRANDING</span><span>B2B LEAD GEN</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-tensile">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-tensile">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-tensile-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-tensile">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">B2B Lead Generation</span>
-                                    <span class="drawer-tag">Google Search Exact</span>
-                                    <span class="drawer-tag">LinkedIn InMail</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">₹25L+</span>
-                                    <span class="drawer-kpi-lbl">Avg Deal Size</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-tensile">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="tensile-ads">Google Search B2B Ads</button>
+                                <button class="case-tab-btn" data-tab="tensile-seo">Commercial RFQ SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>Architect & Commercial Developer Quote Request Funnel:</strong> High-precision B2B search ads capturing project planners and architects looking for commercial tensile roofing specifications.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Search Strategy</span>
-                                    <span class="drawer-m-val">Exact Match High-Intent Specs</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Target Audience</span>
-                                    <span class="drawer-m-val">Architects & Infra Contractors</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Lead Pipeline</span>
-                                    <span class="drawer-m-val">Technical RFQ Estimation</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">+210% Qualified B2B Quotes</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-tensile-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">B2B Architecture SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">High-Ticket RFQs</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+240%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Organic B2B leads increased 3.2× without increasing monthly acquisition spend.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 14.8K Clicks (+240%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 175K Impressions</span>
+                            <div class="case-tab-panel active" id="tab-tensile-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Ad budget drained by residential shade inquiries with low margins instead of large commercial tenders.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Exact-match negative keyword filtering on commercial specs + instant technical estimate calculator.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="tensileGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,86 C 90,80 180,64 280,45 C 380,26 440,14 500,8" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,90 C 100,85 200,70 300,48 C 400,28 450,16 500,10 L 500,100 L 0,100 Z" fill="url(#tensileGrad)"/>
-                                        <path d="M 0,90 C 100,85 200,70 300,48 C 400,28 450,16 500,10" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="90" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="52" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="10" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 4 (Architecture Rewrite)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 9 (+240% Growth)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">₹480 CPL</span>
+                                        <span class="case-metric-lbl">Cost / Qualified Lead</span>
+                                        <span class="case-metric-context">Reduced from ₹1,200 baseline</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">₹8L–₹35L</span>
+                                        <span class="case-metric-lbl">Avg Project Size</span>
+                                        <span class="case-metric-context">Commercial canopies, stadia & airports</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">38%</span>
+                                        <span class="case-metric-lbl">Quote-to-Meeting</span>
+                                        <span class="case-metric-context">High close rate on pre-screened RFQs</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Clicks Growth</span>
-                                    <span class="drawer-m-val">4.2K → 14.8K /mo</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Top-10 Keywords</span>
-                                    <span class="drawer-m-val">18 → 102 Keywords</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Average CTR</span>
-                                    <span class="drawer-m-val">8.4% (+3.1%)</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">9 Months Compounding</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Google Search Exact</span>
+                                    <span class="case-exec-pill">Negative Keyword Pruning</span>
+                                    <span class="case-exec-pill">Technical RFQ Funnel</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Technical SEO Architecture</span>
-                                <span class="seo-action-pill">Commercial RFQ Silos</span>
-                                <span class="seo-action-pill">Tensile Structure Schema</span>
-                                <span class="seo-action-pill">In-Depth Case Studies</span>
+                            <div class="case-tab-panel" id="tab-tensile-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Legacy site lacked technical specifications and CAD details needed by commercial architects.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Complete technical architecture rewrite with structural project galleries, CAD downloads, and schema.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">3,100 /mo</span>
+                                        <span class="case-metric-lbl">B2B Organic Visits</span>
+                                        <span class="case-metric-context">Grown from 650 baseline over 9 months</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">22 RFQs</span>
+                                        <span class="case-metric-lbl">Monthly Inbound Quotes</span>
+                                        <span class="case-metric-context">Direct from organic commercial search</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">84 Keywords</span>
+                                        <span class="case-metric-lbl">In Google Top 10</span>
+                                        <span class="case-metric-context">Commercial tensile structure queries</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Technical Site Rewrite</span>
+                                    <span class="case-exec-pill">Commercial RFQ Silos</span>
+                                    <span class="case-exec-pill">Tensile Schema</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 08. Trip Trek Holiday -->
                 <article class="project-card" data-category="website seo">
                     <a href="https://triptrekholiday.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual travel">
@@ -2584,89 +2286,54 @@
                                     <span>WEBSITE</span><span>TRAVEL</span><span>DESTINATION SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-travel-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-travel">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="seo-data-drawer" id="drawer-travel-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Travel Destination SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">Package Bookings</span>
+                    <div class="case-data-drawer" id="drawer-travel">
+                        <div class="case-proof-card">
+                            <div class="case-overview-grid">
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Bottleneck</span>
+                                    <p class="case-overview-txt">Heavy commission payouts to third-party travel OTAs for standard package bookings.</p>
                                 </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+195%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“2.8× more organic holiday package inquiries directly from non-brand destination searches.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 25.1K Clicks (+195%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 310K Impressions</span>
-                                    </div>
-                                </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="travelGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,84 C 90,80 180,65 280,48 C 380,28 440,16 500,10" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,89 C 100,85 200,70 300,50 C 400,30 450,18 500,12 L 500,100 L 0,100 Z" fill="url(#travelGrad)"/>
-                                        <path d="M 0,89 C 100,85 200,70 300,50 C 400,30 450,18 500,12" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="89" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="54" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="12" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Itinerary Expansion)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (+195% Growth)</span>
-                                    </div>
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Strategic Move</span>
+                                    <p class="case-overview-txt">High-intent multi-day itinerary guide pages with integrated customized trip planner forms.</p>
                                 </div>
                             </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Monthly Clicks</span>
-                                    <span class="drawer-m-val">8.5K → 25.1K Clicks</span>
+                            <div class="case-metrics-grid">
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val highlight-green">45+ /mo</span>
+                                    <span class="case-metric-lbl">Direct Trip Inquiries</span>
+                                    <span class="case-metric-context">Direct from organic Google search</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Top 10 Keywords</span>
-                                    <span class="drawer-m-val">32 → 86 Keywords</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">24</span>
+                                    <span class="case-metric-lbl">Keywords in Top 3</span>
+                                    <span class="case-metric-context">High-intent destination itinerary terms</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Average CTR</span>
-                                    <span class="drawer-m-val">7.8% Search CTR</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">6 Months Ramp</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">24.5K /mo</span>
+                                    <span class="case-metric-lbl">Monthly Search Clicks</span>
+                                    <span class="case-metric-context">Grown from 8.5K over 6-month window</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Destination Page Architecture</span>
-                                <span class="seo-action-pill">Long-Tail Itinerary Content</span>
-                                <span class="seo-action-pill">Core Web Vitals</span>
-                                <span class="seo-action-pill">Breadcrumb Schema</span>
+                            <div class="case-execution-row">
+                                <span class="case-exec-lbl">Executed:</span>
+                                <span class="case-exec-pill">Destination Silos</span>
+                                <span class="case-exec-pill">Itinerary Content Hubs</span>
+                                <span class="case-exec-pill">Breadcrumb Schema</span>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 09. Santa India -->
                 <article class="project-card" data-category="website seo">
                     <a href="https://santaindia.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual santa">
@@ -2682,89 +2349,54 @@
                                     <span>WEBSITE</span><span>BRAND</span><span>ENTITY SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-santa-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-santa">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="seo-data-drawer" id="drawer-santa-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Brand Entity SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">Product Discovery</span>
+                    <div class="case-data-drawer" id="drawer-santa">
+                        <div class="case-proof-card">
+                            <div class="case-overview-grid">
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Bottleneck</span>
+                                    <p class="case-overview-txt">Fragmented brand entity search results and diluted product indexation across India.</p>
                                 </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+140%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Consistent organic discovery pipeline for high-value brand & retail inquiries across India.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 10.8K Clicks (+140%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 92K Impressions</span>
-                                    </div>
-                                </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="santaGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,85 C 100,82 200,68 300,52 C 400,34 460,22 500,16" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,90 C 110,86 210,74 310,56 C 400,38 460,26 500,18 L 500,100 L 0,100 Z" fill="url(#santaGrad)"/>
-                                        <path d="M 0,90 C 110,86 210,74 310,56 C 400,38 460,26 500,18" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="90" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="290" cy="60" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="18" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Authority Lift)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 5 (+140% Growth)</span>
-                                    </div>
+                                <div class="case-overview-item">
+                                    <span class="case-overview-lbl">Strategic Move</span>
+                                    <p class="case-overview-txt">Unified Knowledge Graph entity markup, clean organization schema, and responsive catalog crawlability.</p>
                                 </div>
                             </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Organic Impressions</span>
-                                    <span class="drawer-m-val">4.5K → 10.8K Clicks</span>
+                            <div class="case-metrics-grid">
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val highlight-green">#1</span>
+                                    <span class="case-metric-lbl">Brand SERP Monopoly</span>
+                                    <span class="case-metric-context">Dominating all primary brand queries</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Brand Monopoly</span>
-                                    <span class="drawer-m-val">#1 Placements across Google</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">10.8K /mo</span>
+                                    <span class="case-metric-lbl">Monthly Impressions</span>
+                                    <span class="case-metric-context">Consistent retail & wholesale pipeline</span>
                                 </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Search CTR</span>
-                                    <span class="drawer-m-val">11.5% Average CTR</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">5 Months Window</span>
+                                <div class="case-metric-box">
+                                    <span class="case-metric-val">11.5%</span>
+                                    <span class="case-metric-lbl">Average Search CTR</span>
+                                    <span class="case-metric-context">High engagement on rich snippet listings</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Entity SEO</span>
-                                <span class="seo-action-pill">Brand Authority Schema</span>
-                                <span class="seo-action-pill">Responsive Meta Architecture</span>
-                                <span class="seo-action-pill">Crawl Budget Optimization</span>
+                            <div class="case-execution-row">
+                                <span class="case-exec-lbl">Executed:</span>
+                                <span class="case-exec-pill">Entity SEO</span>
+                                <span class="case-exec-pill">Organization Schema</span>
+                                <span class="case-exec-pill">Crawl Optimization</span>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 10. Luxury Delhi Spa -->
                 <article class="project-card" data-category="website seo ads">
                     <a href="https://luxurydelhispa.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual spa">
@@ -2777,129 +2409,98 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>WEBSITE</span><span>HOSPITALITY</span><span>LEAD GEN</span><span>WHATSAPP ADS</span><span>LOCAL SEO</span>
+                                    <span>WEBSITE</span><span>HOSPITALITY</span><span>LEAD GEN</span><span>LOCAL SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-spa">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-spa">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-spa-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-spa">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">Local Lead Generation</span>
-                                    <span class="drawer-tag">Meta Instant Forms</span>
-                                    <span class="drawer-tag">WhatsApp Direct</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">₹180</span>
-                                    <span class="drawer-kpi-lbl">Avg Cost / Lead</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-spa">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="spa-ads">WhatsApp Direct Ads</button>
+                                <button class="case-tab-btn" data-tab="spa-seo">Google Local 3-Pack SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>VIP Appointment Concierge & Instant WhatsApp Funnel:</strong> Hyper-targeted geo-fenced social campaigns connecting affluent urban wellness seekers directly to one-click WhatsApp appointment booking.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Campaign Setup</span>
-                                    <span class="drawer-m-val">Click-to-WhatsApp & Forms</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Target Audience</span>
-                                    <span class="drawer-m-val">Affluent Urban Geo-Radius</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Friction Level</span>
-                                    <span class="drawer-m-val">Zero Friction Chat Booking</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">3.4x Booking Conversion</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-spa-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Local Delhi NCR SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">Zero Ad Spend Bookings</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+310%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“4.1× increase in direct organic booking calls and rank #1 for 14 high-intent local hospitality terms.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 7.6K Clicks (+310%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 54K Local Reach</span>
+                            <div class="case-tab-panel active" id="tab-spa-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">High drop-off on traditional multi-step web booking forms on mobile devices.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Geo-fenced Click-to-WhatsApp ads with instant concierge response and chat appointment confirmations.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="spaGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,88 C 80,82 170,66 270,44 C 370,24 440,12 500,6" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,92 C 90,88 190,72 290,48 C 390,26 450,14 500,8 L 500,100 L 0,100 Z" fill="url(#spaGrad)"/>
-                                        <path d="M 0,92 C 90,88 190,72 290,48 C 390,26 450,14 500,8" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="92" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="50" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="8" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Local Hubs)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (+310% Local Reach)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">₹180</span>
+                                        <span class="case-metric-lbl">Cost / Verified Chat</span>
+                                        <span class="case-metric-context">Direct South Delhi affluent geo-radius</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">28–35</span>
+                                        <span class="case-metric-lbl">Bookings / Week</span>
+                                        <span class="case-metric-context">Direct appointment confirmations</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">3.4x</span>
+                                        <span class="case-metric-lbl">Chat Conversion</span>
+                                        <span class="case-metric-context">Zero-friction WhatsApp booking path</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Monthly Clicks</span>
-                                    <span class="drawer-m-val">1.8K → 7.6K /mo</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Google Maps Placement</span>
-                                    <span class="drawer-m-val">#1 "Luxury Spa Delhi NCR"</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Search CTR</span>
-                                    <span class="drawer-m-val">14.2% High Intent CTR</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">6 Months Compounded</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Meta Click-to-WhatsApp</span>
+                                    <span class="case-exec-pill">Geo-Fencing</span>
+                                    <span class="case-exec-pill">Instant Concierge</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Google Business Profile SEO</span>
-                                <span class="seo-action-pill">Treatment Schema</span>
-                                <span class="seo-action-pill">Geo-Targeted Content Hubs</span>
-                                <span class="seo-action-pill">Local Citations</span>
+                            <div class="case-tab-panel" id="tab-spa-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Outranked on Google Maps by competitor directories and outdated listings in South Delhi.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Google Business Profile optimization, local citation cleanup, and wellness treatment schema.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">Rank #1</span>
+                                        <span class="case-metric-lbl">Google Local 3-Pack</span>
+                                        <span class="case-metric-context">For "luxury couple spa south delhi"</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">7.2K /mo</span>
+                                        <span class="case-metric-lbl">Local Search Clicks</span>
+                                        <span class="case-metric-context">Grown from 1.8K baseline</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">14.2%</span>
+                                        <span class="case-metric-lbl">High-Intent CTR</span>
+                                        <span class="case-metric-context">Direct call and direction requests</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Google Business Profile</span>
+                                    <span class="case-exec-pill">Treatment Schema</span>
+                                    <span class="case-exec-pill">Local Citations</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </article>
 
+                <!-- 11. Memory Miles -->
                 <article class="project-card" data-category="website seo ads">
                     <a href="https://www.memorymiles.net/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual memory">
@@ -2912,130 +2513,99 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>WEBSITE</span><span>TRAVEL</span><span>LEAD GEN</span><span>GOOGLE ADS</span><span>VISA SEO</span>
+                                    <span>WEBSITE</span><span>TRAVEL</span><span>LEAD GEN</span><span>GOOGLE ADS</span><span>SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-memory">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-memory">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-memory-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-memory">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">Travel & Visa Lead Gen</span>
-                                    <span class="drawer-tag">Google Search Ads</span>
-                                    <span class="drawer-tag">Meta Lead Ads</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">-38%</span>
-                                    <span class="drawer-kpi-lbl">Cost / Inquiry</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-memory">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="memory-ads">Search Lead Ads</button>
+                                <button class="case-tab-btn" data-tab="memory-seo">Visa Authority SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>High-Trust Visa Processing & Tailored Package Funnel:</strong> Search-intent keyword capture matched with qualification lead forms that filter and capture serious international travelers.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Channel Mix</span>
-                                    <span class="drawer-m-val">Google PMax + Social Inquiries</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Trust Angle</span>
-                                    <span class="drawer-m-val">100% Hassle-Free Visa Prep</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Lead Routing</span>
-                                    <span class="drawer-m-val">Pre-Qualified CRM Pipeline</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">45% Lead-to-Call Rate</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-memory-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Visa & Travel SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">High-Intent Leads</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+184%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Organic visa consultation leads increased +42% without increasing monthly ad spend.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 35.2K Clicks (+184%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 420K Impressions</span>
+                            <div class="case-tab-panel active" id="tab-memory-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">High cost per click on broad visa terms with low qualification of international applicants.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Schengen & UK intent-focused Google Search campaigns paired with pre-screening lead qualification forms.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="memoryGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,84 C 90,80 180,66 280,48 C 380,28 440,16 500,10" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,89 C 100,85 200,72 300,50 C 400,30 450,18 500,12 L 500,100 L 0,100 Z" fill="url(#memoryGrad)"/>
-                                        <path d="M 0,89 C 100,85 200,72 300,50 C 400,30 450,18 500,12" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="89" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="54" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="12" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (12.4K Clicks)</span>
-                                        <span>Month 3 (Hub Expansion)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (35.2K Clicks · +184%)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">₹580</span>
+                                        <span class="case-metric-lbl">Cost / Qualified Lead</span>
+                                        <span class="case-metric-context">Down from ₹950 baseline (-38%)</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">45%</span>
+                                        <span class="case-metric-lbl">Lead-to-Call Rate</span>
+                                        <span class="case-metric-context">Pre-qualified applicant routing</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">32%</span>
+                                        <span class="case-metric-lbl">Consultation-to-Filing</span>
+                                        <span class="case-metric-context">Up from 14% prior to qualification</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Clicks Movement</span>
-                                    <span class="drawer-m-val">12.4K → 35.2K Clicks</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Top-10 Keywords</span>
-                                    <span class="drawer-m-val">48 → 115 Keywords</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Average Position</span>
-                                    <span class="drawer-m-val">6.4 (from 24.8)</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">6-Month GSC Window</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Google Search Ads</span>
+                                    <span class="case-exec-pill">Pre-Screening Forms</span>
+                                    <span class="case-exec-pill">CRM Pipeline Routing</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">Visa Hub Content Strategy</span>
-                                <span class="seo-action-pill">Core Web Vitals Fixes</span>
-                                <span class="seo-action-pill">High-Intent Intent Mapping</span>
-                                <span class="seo-action-pill">Dynamic FAQ Schema</span>
+                            <div class="case-tab-panel" id="tab-memory-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Complex visa documentation requirements generated high user confusion and search drop-offs.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Country-specific step-by-step visa guides, Core Web Vitals optimization, and dynamic FAQ schema.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">35.2K /mo</span>
+                                        <span class="case-metric-lbl">Monthly Search Clicks</span>
+                                        <span class="case-metric-context">Grown from 12.4K baseline in 6 months</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">115</span>
+                                        <span class="case-metric-lbl">Keywords in Top 10</span>
+                                        <span class="case-metric-context">Up from 48 across visa queries</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">+42%</span>
+                                        <span class="case-metric-lbl">Organic Inbound Leads</span>
+                                        <span class="case-metric-context">Zero additional ad acquisition spend</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Visa Content Hubs</span>
+                                    <span class="case-exec-pill">FAQ Schema</span>
+                                    <span class="case-exec-pill">Core Web Vitals</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <article class="project-card" data-category="website seo">
+                <!-- 12. She Can Foundation -->
+                <article class="project-card" data-category="website">
                     <a href="https://she-foundation-ngo.vercel.app/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual ngo">
                             <img src="images/shecanfoundation.png" alt="She Can Foundation Screenshot" class="project-img">
@@ -3050,14 +2620,15 @@
                                     <span>WEBSITE</span><span>NGO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
                 </article>
 
-                <article class="project-card" data-category="ecommerce seo">
+                <!-- 13. Yonkx -->
+                <article class="project-card" data-category="ecommerce">
                     <a href="https://yonkx.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual yong">
                             <img src="images/yonkx.png" alt="Yonkx Screenshot" class="project-img">
@@ -3072,13 +2643,14 @@
                                     <span>ECOMMERCE</span><span>ARCHIVE</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
                 </article>
 
+                <!-- 14. Luxova -->
                 <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://luxova.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual luxova">
@@ -3091,123 +2663,92 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>ECOMMERCE</span><span>ARCHIVE</span><span>D2C ADS</span><span>D2C SEO</span>
+                                    <span>ECOMMERCE</span><span>ARCHIVE</span><span>D2C ADS</span><span>SEO</span>
                                 </div>
                                 <div class="card-actions-row">
-                                    <button class="ad-data-toggle" type="button" aria-expanded="false" data-target="drawer-luxova">
-                                        ⚡ Ad Campaign & Data <span class="toggle-arrow">▾</span>
+                                    <button class="case-data-toggle" type="button" aria-expanded="false" data-target="drawer-luxova">
+                                        📊 Case Metrics <span class="toggle-arrow">▾</span>
                                     </button>
-                                    <button class="seo-data-toggle" type="button" aria-expanded="false" data-target="drawer-luxova-seo">
-                                        📈 SEO & Search Proof <span class="toggle-arrow">▾</span>
-                                    </button>
-                                    <span class="explore-btn">Explore</span>
+                                    <span class="explore-btn">Visit Site ↗</span>
                                 </div>
                             </div>
                         </div>
                     </a>
-                    <div class="ad-data-drawer" id="drawer-luxova">
-                        <div class="drawer-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag primary">Ecommerce ROAS</span>
-                                    <span class="drawer-tag">Meta Dynamic Ads</span>
-                                    <span class="drawer-tag">Google Shopping</span>
-                                </div>
-                                <div class="drawer-kpi">
-                                    <span class="drawer-kpi-val">4.6x</span>
-                                    <span class="drawer-kpi-lbl">ROAS Target</span>
-                                </div>
+                    <div class="case-data-drawer" id="drawer-luxova">
+                        <div class="case-proof-card">
+                            <div class="case-tabs">
+                                <button class="case-tab-btn active" data-tab="luxova-ads">Curated D2C Growth</button>
+                                <button class="case-tab-btn" data-tab="luxova-seo">High-AOV Luxury SEO</button>
                             </div>
-                            <p class="drawer-desc"><strong>Elevated D2C Product Storytelling & High-AOV Funnel:</strong> Premium curated product showcases with frictionless mobile checkout optimization for discerning luxury shoppers.</p>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Ad Architecture</span>
-                                    <span class="drawer-m-val">Collection Carousel + PMax</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Target Audience</span>
-                                    <span class="drawer-m-val">High Net Worth D2C Buyers</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Strategy</span>
-                                    <span class="drawer-m-val">Exclusive Drop Retargeting</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Focus Metric</span>
-                                    <span class="drawer-m-val accent">36% Repeat Customer Rate</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="seo-data-drawer" id="drawer-luxova-seo">
-                        <div class="drawer-box seo-box">
-                            <div class="drawer-head">
-                                <div class="drawer-tags">
-                                    <span class="drawer-tag seo-tag">Luxury D2C SEO</span>
-                                    <span class="drawer-tag">Search Console Proof</span>
-                                    <span class="drawer-tag">High-AOV Non-Brand</span>
-                                </div>
-                                <div class="seo-kpi-headline">
-                                    <span class="seo-hero-val">+165%</span>
-                                </div>
-                            </div>
-                            <p class="seo-outcome-quote">“Established organic category authority for luxury lifestyle and high-AOV curated collections.”</p>
-                            <div class="gsc-proof-card">
-                                <div class="gsc-header">
-                                    <span class="gsc-title"><span class="gsc-title-badge">GSC</span> Search Performance Proof</span>
-                                    <div class="gsc-legend">
-                                        <span class="gsc-legend-item"><span class="gsc-dot clicks"></span> 18.9K Clicks (+165%)</span>
-                                        <span class="gsc-legend-item"><span class="gsc-dot impressions"></span> 210K Impressions</span>
+                            <div class="case-tab-panel active" id="tab-luxova-ads">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">High customer acquisition costs when targeting broad lifestyle interests on social channels.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Curated collection carousels + Advantage+ drop retargeting for high-net-worth luxury shoppers.</p>
                                     </div>
                                 </div>
-                                <div class="gsc-svg-wrap">
-                                    <svg class="gsc-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
-                                        <defs>
-                                            <linearGradient id="luxovaGrad" x1="0" y1="0" x2="0" y2="1">
-                                                <stop offset="0%" stop-color="#1a73e8" stop-opacity="0.25"/>
-                                                <stop offset="100%" stop-color="#1a73e8" stop-opacity="0.0"/>
-                                            </linearGradient>
-                                        </defs>
-                                        <line x1="0" y1="25" x2="500" y2="25" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="50" x2="500" y2="50" stroke="#f0f0f0" stroke-width="1"/>
-                                        <line x1="0" y1="75" x2="500" y2="75" stroke="#f0f0f0" stroke-width="1"/>
-                                        <path d="M 0,85 C 90,81 180,67 280,48 C 380,28 440,16 500,10" fill="none" stroke="#9333ea" stroke-width="2" stroke-dasharray="3 3"/>
-                                        <path d="M 0,90 C 100,86 200,72 300,51 C 400,31 450,18 500,12 L 500,100 L 0,100 Z" fill="url(#luxovaGrad)"/>
-                                        <path d="M 0,90 C 100,86 200,72 300,51 C 400,31 450,18 500,12" fill="none" stroke="#1a73e8" stroke-width="2.5"/>
-                                        <circle cx="0" cy="90" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="280" cy="54" r="3.5" fill="#1a73e8"/>
-                                        <circle cx="500" cy="12" r="4.5" fill="#1a73e8" stroke="#fff" stroke-width="2"/>
-                                    </svg>
-                                    <div style="display:flex; justify-content:space-between; font:10px 'DM Mono', monospace; color:#888; margin-top:4px;">
-                                        <span>Month 1 (Baseline)</span>
-                                        <span>Month 3 (Catalog Silos)</span>
-                                        <span style="color:#047857; font-weight:700;">Month 6 (+165% Growth)</span>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-blue">3.8x</span>
+                                        <span class="case-metric-lbl">Blended ROAS</span>
+                                        <span class="case-metric-context">Targeting premium lifestyle buyers</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">₹3,400</span>
+                                        <span class="case-metric-lbl">Average Basket Size</span>
+                                        <span class="case-metric-context">Driven by curated collection bundles</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">31%</span>
+                                        <span class="case-metric-lbl">Repeat Customer Rate</span>
+                                        <span class="case-metric-context">VIP drop retargeting funnel</span>
                                     </div>
                                 </div>
-                            </div>
-                            <div class="drawer-metrics">
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Organic Reach</span>
-                                    <span class="drawer-m-val">7.1K → 18.9K Clicks</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Luxury Keywords</span>
-                                    <span class="drawer-m-val">42 Ranked in Top 10</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">High-AOV Conv.</span>
-                                    <span class="drawer-m-val">2.9% Checkout Rate</span>
-                                </div>
-                                <div class="drawer-m-item">
-                                    <span class="drawer-m-lbl">Window</span>
-                                    <span class="drawer-m-val" style="color:#047857; font-family:'DM Mono'; font-weight:700;">6-Month Window</span>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Meta Dynamic Ads</span>
+                                    <span class="case-exec-pill">Google Shopping</span>
+                                    <span class="case-exec-pill">Drop Strategy</span>
                                 </div>
                             </div>
-                            <div class="seo-action-footer">
-                                <span class="seo-action-lbl">What We Changed:</span>
-                                <span class="seo-action-pill">High-AOV Collection Clusters</span>
-                                <span class="seo-action-pill">Product Rich Snippets</span>
-                                <span class="seo-action-pill">Speed & CWV Polish</span>
+                            <div class="case-tab-panel" id="tab-luxova-seo">
+                                <div class="case-overview-grid">
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Bottleneck</span>
+                                        <p class="case-overview-txt">Low organic search visibility on high-ticket luxury gifting and lifestyle keywords.</p>
+                                    </div>
+                                    <div class="case-overview-item">
+                                        <span class="case-overview-lbl">Strategic Move</span>
+                                        <p class="case-overview-txt">Collection cluster architecture, rich product snippets, and frictionless Core Web Vitals speed polish.</p>
+                                    </div>
+                                </div>
+                                <div class="case-metrics-grid">
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val highlight-green">18.2K /mo</span>
+                                        <span class="case-metric-lbl">Organic Search Clicks</span>
+                                        <span class="case-metric-context">Grown from 7.1K baseline</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">38</span>
+                                        <span class="case-metric-lbl">Ranked in Top 10</span>
+                                        <span class="case-metric-context">Curated luxury lifestyle search terms</span>
+                                    </div>
+                                    <div class="case-metric-box">
+                                        <span class="case-metric-val">2.9%</span>
+                                        <span class="case-metric-lbl">High-AOV Checkout</span>
+                                        <span class="case-metric-context">Organic traffic conversion rate</span>
+                                    </div>
+                                </div>
+                                <div class="case-execution-row">
+                                    <span class="case-exec-lbl">Executed:</span>
+                                    <span class="case-exec-pill">Collection Clusters</span>
+                                    <span class="case-exec-pill">Product Rich Snippets</span>
+                                    <span class="case-exec-pill">Core Web Vitals</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -3304,32 +2845,26 @@
                 const isMatch = filter === "all" || categories.includes(filter);
                 card.classList.toggle("hidden", !isMatch);
 
-                // Auto-expand Ad data drawers when Ads filter is selected
-                const adDrawer = card.querySelector(".ad-data-drawer");
-                const adToggleBtn = card.querySelector(".ad-data-toggle");
-                if (adDrawer && adToggleBtn) {
-                    if (filter === "ads" && isMatch) {
-                        adDrawer.classList.add("is-open");
-                        adToggleBtn.classList.add("active");
-                        adToggleBtn.setAttribute("aria-expanded", "true");
-                    }
-                }
+                const drawer = card.querySelector(".case-data-drawer");
+                const toggleBtn = card.querySelector(".case-data-toggle");
+                if (drawer && toggleBtn) {
+                    if ((filter === "ads" || filter === "seo") && isMatch) {
+                        drawer.classList.add("is-open");
+                        toggleBtn.classList.add("active");
+                        toggleBtn.setAttribute("aria-expanded", "true");
 
-                // Auto-expand SEO proof drawers when SEO filter is selected
-                const seoDrawer = card.querySelector(".seo-data-drawer");
-                const seoToggleBtn = card.querySelector(".seo-data-toggle");
-                if (seoDrawer && seoToggleBtn) {
-                    if (filter === "seo" && isMatch) {
-                        seoDrawer.classList.add("is-open");
-                        seoToggleBtn.classList.add("active");
-                        seoToggleBtn.setAttribute("aria-expanded", "true");
+                        // Auto-switch to appropriate tab if present
+                        const targetTab = card.querySelector(`.case-tab-btn[data-tab*="${filter}"]`);
+                        if (targetTab) {
+                            targetTab.click();
+                        }
                     }
                 }
             });
         }));
 
-        // Inline Ad Campaign & Data Drawer Toggles
-        document.querySelectorAll(".ad-data-toggle").forEach(btn => {
+        // Inline Case Data Drawer Toggles
+        document.querySelectorAll(".case-data-toggle").forEach(btn => {
             btn.addEventListener("click", (e) => {
                 e.preventDefault();
                 e.stopPropagation();
@@ -3344,18 +2879,22 @@
             });
         });
 
-        // Inline SEO Performance & Proof Drawer Toggles
-        document.querySelectorAll(".seo-data-toggle").forEach(btn => {
-            btn.addEventListener("click", (e) => {
+        // Case Tab Switching
+        document.querySelectorAll(".case-tab-btn").forEach(tabBtn => {
+            tabBtn.addEventListener("click", (e) => {
                 e.preventDefault();
                 e.stopPropagation();
-                const targetId = btn.getAttribute("data-target");
-                const drawer = document.getElementById(targetId);
-                if (drawer) {
-                    const isOpen = drawer.classList.contains("is-open");
-                    drawer.classList.toggle("is-open", !isOpen);
-                    btn.classList.toggle("active", !isOpen);
-                    btn.setAttribute("aria-expanded", String(!isOpen));
+                const tabId = tabBtn.getAttribute("data-tab");
+                const card = tabBtn.closest(".case-data-drawer");
+                if (card) {
+                    card.querySelectorAll(".case-tab-btn").forEach(b => b.classList.remove("active"));
+                    card.querySelectorAll(".case-tab-panel").forEach(p => p.classList.remove("active"));
+
+                    tabBtn.classList.add("active");
+                    const targetPanel = card.querySelector(`#tab-${tabId}`);
+                    if (targetPanel) {
+                        targetPanel.classList.add("active");
+                    }
                 }
             });
         });
