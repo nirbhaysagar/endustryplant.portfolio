@@ -931,6 +931,321 @@
         }
 
 
+        /* ==========================================================================
+           Paid Ads & Performance Marketing Section Styles
+           ========================================================================== */
+        .ads-section {
+            padding-top: 120px;
+            padding-bottom: 120px;
+            border-top: 1px solid var(--line);
+            position: relative;
+        }
+
+        .ads-section .section-top {
+            margin-bottom: 35px;
+        }
+
+        .ad-filters {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid var(--line);
+            padding-bottom: 22px;
+            margin-bottom: 35px;
+        }
+
+        .ad-filter {
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 999px;
+            padding: 11px 20px;
+            font: 500 13px "DM Mono", monospace;
+            color: #111;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ad-filter.active,
+        .ad-filter:hover {
+            background: #0b24e6;
+            color: #fff;
+            border-color: #0b24e6;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(11, 36, 230, 0.25);
+        }
+
+        .ad-filter span {
+            opacity: .7;
+            font-size: 11px;
+        }
+
+        .ads-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+        .ad-card {
+            background: rgba(255, 255, 255, 0.55);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ad-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 32px rgba(17, 18, 16, 0.08);
+            border-color: rgba(11, 36, 230, 0.35);
+            background: rgba(255, 255, 255, 0.85);
+        }
+
+        .ad-card.hidden {
+            display: none;
+        }
+
+        .ad-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            gap: 12px;
+        }
+
+        .ad-card-brand {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .ad-card-brand h3 {
+            font: 700 28px/1.1 "Manrope", sans-serif;
+            color: #111;
+            margin: 0;
+            letter-spacing: -0.02em;
+        }
+
+        .ad-card-brand .ad-industry {
+            font: 11px "DM Mono", monospace;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .ad-type-badge {
+            font: 600 11px/1 "DM Mono", monospace;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .ad-type-badge.video {
+            background: rgba(220, 38, 38, 0.08);
+            color: #c5221f;
+            border: 1px solid rgba(220, 38, 38, 0.2);
+        }
+
+        .ad-type-badge.lead {
+            background: rgba(11, 36, 230, 0.08);
+            color: #0b24e6;
+            border: 1px solid rgba(11, 36, 230, 0.2);
+        }
+
+        .ad-type-badge.ecommerce {
+            background: rgba(16, 149, 106, 0.1);
+            color: #0d7a55;
+            border: 1px solid rgba(16, 149, 106, 0.25);
+        }
+
+        .ad-type-badge.saas {
+            background: rgba(109, 40, 217, 0.08);
+            color: #6d28d9;
+            border: 1px solid rgba(109, 40, 217, 0.2);
+        }
+
+        .ad-visual-wrap {
+            position: relative;
+            height: 240px;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #1a1a1a;
+            margin-bottom: 20px;
+            border: 1px solid rgba(17, 18, 16, 0.08);
+        }
+
+        .ad-visual-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            display: block;
+        }
+
+        .ad-card:hover .ad-visual-img {
+            transform: scale(1.03);
+        }
+
+        .ad-platform-overlay {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            z-index: 2;
+        }
+
+        .ad-platform-tag {
+            background: rgba(17, 18, 16, 0.85);
+            backdrop-filter: blur(6px);
+            color: #f1f0ea;
+            font: 500 10px "DM Mono", monospace;
+            padding: 4px 10px;
+            border-radius: 4px;
+            letter-spacing: 0.02em;
+        }
+
+        .ad-highlight-chip {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: #0b24e6;
+            color: #fff;
+            font: 700 11px "DM Mono", monospace;
+            padding: 5px 12px;
+            border-radius: 999px;
+            box-shadow: 0 4px 12px rgba(11, 36, 230, 0.4);
+            z-index: 2;
+        }
+
+        .ad-video-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: rgba(17, 18, 16, 0.75);
+            backdrop-filter: blur(4px);
+            border: 1.5px solid rgba(255, 255, 255, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 15px;
+            transition: transform 0.3s ease, background 0.3s ease;
+            z-index: 2;
+        }
+
+        .ad-card:hover .ad-video-play {
+            transform: translate(-50%, -50%) scale(1.12);
+            background: #0b24e6;
+            border-color: #0b24e6;
+        }
+
+        .ad-body {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .ad-concept {
+            font: 13px/1.6 "Manrope", sans-serif;
+            color: #2b2b2b;
+            margin: 0;
+        }
+
+        .ad-concept strong {
+            color: #111;
+        }
+
+        .ad-spec-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 12px 14px;
+        }
+
+        .ad-spec-item {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+
+        .ad-spec-label {
+            font: 10px "DM Mono", monospace;
+            color: #777;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        .ad-spec-val {
+            font: 600 12px/1.3 "Manrope", sans-serif;
+            color: #111;
+        }
+
+        .ad-spec-val.metric-accent {
+            color: #0b24e6;
+            font-family: "DM Mono", monospace;
+            font-weight: 700;
+        }
+
+        .ad-card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--line);
+        }
+
+        .ad-funnel-tag {
+            font: 11px "DM Mono", monospace;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .ad-funnel-tag::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #0b24e6;
+            display: inline-block;
+        }
+
+        .ad-view-link {
+            font: 600 12px "Manrope", sans-serif;
+            color: #0b24e6;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .ad-view-link:hover {
+            color: #0719a3;
+            transform: translateX(2px);
+        }
+
         .capabilities {
             padding-top: 120px;
             padding-bottom: 120px;
@@ -1221,6 +1536,24 @@
                 flex-wrap: wrap
             }
 
+            .ads-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .ad-card-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .ad-visual-wrap {
+                height: 200px;
+            }
+
+            .ad-spec-grid {
+                grid-template-columns: 1fr;
+            }
+
             .cursor-glow {
                 display: none
             }
@@ -1250,11 +1583,13 @@
                 font-size: 27px
             }
 
-            .filters {
+            .filters,
+            .ad-filters {
                 gap: 6px
             }
 
-            .filter {
+            .filter,
+            .ad-filter {
                 font-size: 11px;
                 padding: 10px 14px;
             }
@@ -1325,6 +1660,7 @@
 
         <nav class="desktop-nav" aria-label="Primary navigation">
             <a href="#work">Work</a>
+            <a href="#ads">Paid Ads</a>
             <a href="#capabilities">Capabilities</a>
             <a href="#process">Process</a>
         </nav>
@@ -1372,7 +1708,7 @@
 
         <section class="proof-strip section">
             <div><strong>14+</strong><span>digital projects</span></div>
-            <div><strong>05</strong><span>core capabilities</span></div>
+            <div><strong>06</strong><span>core capabilities</span></div>
             <div><strong>01</strong><span>team, end-to-end</span></div>
             <p>Different industries. Different audiences. One standard: make the experience earn its place.</p>
         </section>
@@ -1390,6 +1726,7 @@
             <div class="filters" role="tablist" aria-label="Filter projects">
                 <button class="filter active" data-filter="all">All work <span>17</span></button>
                 <button class="filter" data-filter="ecommerce">Ecommerce</button>
+                <button class="filter" data-filter="ads">Ads & Performance</button>
                 <button class="filter" data-filter="website">Websites</button>
                 <button class="filter" data-filter="platform">Platforms</button>
                 <button class="filter" data-filter="saas">SaaS</button>
@@ -1398,7 +1735,7 @@
             </div>
 
             <div class="project-grid">
-                <article class="project-card" data-category="saas">
+                <article class="project-card" data-category="saas ads">
                     <a href="https://orbit.forion.dev/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual orbit">
                                 <img src="images/orbit.png" alt="Orbit Screenshot" class="project-img">
@@ -1458,7 +1795,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce seo">
+                                <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://islandrangoli.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual rangoli">
                                 <img src="images/islandrangoli.png" alt="Island Rangoli Screenshot" class="project-img">
@@ -1479,7 +1816,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce seo">
+                                <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://www.crunchyfashion.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual fashion">
                                 <img src="images/crunchyfashion.png" alt="Crunchy Fashion Screenshot" class="project-img">
@@ -1500,7 +1837,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce seo">
+                                <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://www.chockriti.com/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual choco">
                                 <img src="images/chockriti.png" alt="Chockriti Screenshot" class="project-img">
@@ -1521,7 +1858,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website ongoing seo">
+                                <article class="project-card" data-category="website ongoing seo ads">
                     <a href="https://allindiantensile.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual tensile">
                                 <img src="images/allindiantensile.png" alt="All Indian Tensile Screenshot" class="project-img">
@@ -1534,7 +1871,7 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>WEBSITE</span><span>SEO</span><span>REBRANDING</span>
+                                    <span>WEBSITE</span><span>SEO</span><span>REBRANDING</span><span>ADS</span>
                                 </div>
                                 <span class="explore-btn">Explore</span>
                             </div>
@@ -1586,7 +1923,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website seo">
+                                <article class="project-card" data-category="website seo ads">
                     <a href="https://luxurydelhispa.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual spa">
                                 <img src="images/luxurydelhispa.png" alt="Luxury Delhi Spa Screenshot" class="project-img">
@@ -1599,7 +1936,7 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>WEBSITE</span><span>HOSPITALITY</span><span>LEAD GEN</span>
+                                    <span>WEBSITE</span><span>HOSPITALITY</span><span>LEAD GEN</span><span>ADS</span>
                                 </div>
                                 <span class="explore-btn">Explore</span>
                             </div>
@@ -1607,7 +1944,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="website seo">
+                                <article class="project-card" data-category="website seo ads">
                     <a href="https://www.memorymiles.net/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual memory">
                                 <img src="images/memorymiles.png" alt="Memory Miles Screenshot" class="project-img">
@@ -1620,7 +1957,7 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>WEBSITE</span><span>TRAVEL</span>
+                                    <span>WEBSITE</span><span>TRAVEL</span><span>LEAD GEN</span><span>ADS</span>
                                 </div>
                                 <span class="explore-btn">Explore</span>
                             </div>
@@ -1671,7 +2008,7 @@
                     </a>
                 </article>
 
-                                <article class="project-card" data-category="ecommerce seo">
+                                <article class="project-card" data-category="ecommerce seo ads">
                     <a href="https://luxova.in/" target="_blank" rel="noopener" class="project-link">
                         <div class="project-visual luxova">
                                 <img src="images/luxova.png" alt="Luxova Screenshot" class="project-img">
@@ -1684,7 +2021,7 @@
                             </div>
                             <div class="info-bottom">
                                 <div class="project-meta">
-                                    <span>ECOMMERCE</span><span>ARCHIVE</span>
+                                    <span>ECOMMERCE</span><span>ARCHIVE</span><span>ADS</span>
                                 </div>
                                 <span class="explore-btn">Explore</span>
                             </div>
@@ -1693,6 +2030,390 @@
                 </article>
 
 
+            </div>
+        </section>
+
+        <section id="ads" class="ads-section section">
+            <div class="section-top">
+                <div>
+                    <div class="eyebrow">PAID ADS & PERFORMANCE MARKETING</div>
+                    <h2>Campaigns built to<br><em>acquire, scale & convert.</em></h2>
+                </div>
+                <p>Creative strategy combined with rigorous media buying. From viral short-form video hooks to high-ticket lead generation funnels and Shopify catalog scaling, we engineer ads that move business metrics.</p>
+            </div>
+
+            <div class="ad-filters" role="tablist" aria-label="Filter ad campaigns">
+                <button class="ad-filter active" data-ad-filter="all">All Campaigns <span>(8)</span></button>
+                <button class="ad-filter" data-ad-filter="video-awareness">Video Awareness Ads</button>
+                <button class="ad-filter" data-ad-filter="lead-gen">High-Intent Lead Gen</button>
+                <button class="ad-filter" data-ad-filter="ecommerce-roas">Ecommerce & Catalog ROAS</button>
+                <button class="ad-filter" data-ad-filter="saas-growth">SaaS & Tech Ads</button>
+            </div>
+
+            <div class="ads-grid">
+                <!-- Ad Card 1: Island Rangoli -->
+                <article class="ad-card" data-ad-type="video-awareness ecommerce-roas">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Island Rangoli</h3>
+                            <span class="ad-industry">Heritage Decor & Ecommerce</span>
+                        </div>
+                        <span class="ad-type-badge video">Video Awareness</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Meta Reels</span>
+                            <span class="ad-platform-tag">YouTube Shorts</span>
+                            <span class="ad-platform-tag">Advantage+</span>
+                        </div>
+                        <div class="ad-highlight-chip">4.2x Blended ROAS</div>
+                        <div class="ad-video-play" title="Preview video creative">▶</div>
+                        <img src="images/islandrangoli.png" alt="Island Rangoli Video Ad Creative" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>Festive Transformation & Unboxing Hook:</strong> 15–30s fast-paced video creative demonstrating rapid 60-second home decor makeover, unboxing simplicity, and reusable luxury styling.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Creative Format</span>
+                                <span class="ad-spec-val">Short-Form Motion & Reels</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Primary Hook</span>
+                                <span class="ad-spec-val">Before vs After Festive Setup</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Conversion Funnel</span>
+                                <span class="ad-spec-val">Shopify Direct Checkout</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">72% 3-Sec Hook Rate</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">Top-of-Funnel Viral Reach & Retargeting</span>
+                            <a href="https://islandrangoli.com/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 2: Luxury Delhi Spa -->
+                <article class="ad-card" data-ad-type="lead-gen">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Luxury Delhi Spa</h3>
+                            <span class="ad-industry">Luxury Hospitality & Wellness</span>
+                        </div>
+                        <span class="ad-type-badge lead">Lead Generation</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Meta Instant Forms</span>
+                            <span class="ad-platform-tag">WhatsApp Direct</span>
+                            <span class="ad-platform-tag">Geo-Targeted</span>
+                        </div>
+                        <div class="ad-highlight-chip">₹180 Avg CPL</div>
+                        <img src="images/luxurydelhispa.png" alt="Luxury Delhi Spa Lead Generation Ad" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>VIP Appointment Concierge & Instant WhatsApp Funnel:</strong> Hyper-targeted geo-fenced social campaigns connecting affluent urban wellness seekers directly to one-click WhatsApp appointment booking.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Campaign Setup</span>
+                                <span class="ad-spec-val">Click-to-WhatsApp & Forms</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Target Audience</span>
+                                <span class="ad-spec-val">Affluent Urban Geo-Radius</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Friction Level</span>
+                                <span class="ad-spec-val">Zero Friction Chat Booking</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">3.4x Booking Conversion</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">High-Intent Direct Acquisition</span>
+                            <a href="https://luxurydelhispa.in/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 3: Crunchy Fashion -->
+                <article class="ad-card" data-ad-type="ecommerce-roas video-awareness">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Crunchy Fashion</h3>
+                            <span class="ad-industry">Fashion Retail & Jewelry</span>
+                        </div>
+                        <span class="ad-type-badge ecommerce">Ecommerce ROAS</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Dynamic Product Ads (DPA)</span>
+                            <span class="ad-platform-tag">Instagram Reels</span>
+                            <span class="ad-platform-tag">Catalog Sales</span>
+                        </div>
+                        <div class="ad-highlight-chip">5.1x Peak ROAS</div>
+                        <div class="ad-video-play" title="Preview video creative">▶</div>
+                        <img src="images/crunchyfashion.png" alt="Crunchy Fashion Ecommerce Ads" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>Multi-SKU Styling Reels & Automated Dynamic Retargeting:</strong> Trend-jacking styling reels paired with automated multi-product dynamic catalog retargeting to convert cart abandoners at high volume.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Ad Format</span>
+                                <span class="ad-spec-val">DPA Catalog + Trend Reels</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Hook Angle</span>
+                                <span class="ad-spec-val">OOTD Styling & Pairing Guide</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Scaling Engine</span>
+                                <span class="ad-spec-val">Advantage+ Shopping Campaigns</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">28% Cart Recovery Rate</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">Full Funnel: TOF to Retargeting</span>
+                            <a href="https://www.crunchyfashion.com/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 4: Memory Miles -->
+                <article class="ad-card" data-ad-type="lead-gen">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Memory Miles</h3>
+                            <span class="ad-industry">Travel & Visa Consultancy</span>
+                        </div>
+                        <span class="ad-type-badge lead">Lead Generation</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Google Search Ads</span>
+                            <span class="ad-platform-tag">Meta Lead Ads</span>
+                            <span class="ad-platform-tag">Custom Landing Page</span>
+                        </div>
+                        <div class="ad-highlight-chip">-38% Cost / Inquiry</div>
+                        <img src="images/memorymiles.png" alt="Memory Miles Lead Generation Ads" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>High-Trust Visa Processing & Tailored Package Funnel:</strong> Search-intent keyword capture matched with qualification lead forms that filter and capture serious international travelers.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Channel Mix</span>
+                                <span class="ad-spec-val">Google PMax + Social Inquiries</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Trust Angle</span>
+                                <span class="ad-spec-val">100% Hassle-Free Visa Prep</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Lead Routing</span>
+                                <span class="ad-spec-val">Pre-Qualified CRM Pipeline</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">45% Lead-to-Call Rate</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">High-Intent Bottom of Funnel (BOFU)</span>
+                            <a href="https://www.memorymiles.net/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 5: Chockriti -->
+                <article class="ad-card" data-ad-type="video-awareness ecommerce-roas">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Chockriti</h3>
+                            <span class="ad-industry">Artisanal Gourmet & Luxury Gifting</span>
+                        </div>
+                        <span class="ad-type-badge video">Video Awareness</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Instagram Stories</span>
+                            <span class="ad-platform-tag">Corporate Gifting</span>
+                            <span class="ad-platform-tag">Brand Cinema</span>
+                        </div>
+                        <div class="ad-highlight-chip">84% Video Completion</div>
+                        <div class="ad-video-play" title="Preview video creative">▶</div>
+                        <img src="images/chockriti.png" alt="Chockriti Sensory Video Ad" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>Sensory Micro-Cinematography & Luxury Gifting Showcase:</strong> Macro cacao temper visuals and exotic flavor storytelling crafted to capture festive corporate gifting and luxury indulgences.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Creative Style</span>
+                                <span class="ad-spec-val">Macro Sensory Video Creative</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Target Audience</span>
+                                <span class="ad-spec-val">Gourmet Foodies & Executives</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Campaign Type</span>
+                                <span class="ad-spec-val">Corporate Festive Catalog</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">3.9x Gifting Campaign ROAS</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">Brand Discovery & High-AOV Gifting</span>
+                            <a href="https://www.chockriti.com/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 6: All Indian Tensile -->
+                <article class="ad-card" data-ad-type="lead-gen">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>All Indian Tensile</h3>
+                            <span class="ad-industry">Tensile Architecture & B2B</span>
+                        </div>
+                        <span class="ad-type-badge lead">Lead Generation</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Google Search Exact</span>
+                            <span class="ad-platform-tag">LinkedIn InMail</span>
+                            <span class="ad-platform-tag">B2B RFQ Funnel</span>
+                        </div>
+                        <div class="ad-highlight-chip">₹25L+ Avg Deal Size</div>
+                        <img src="images/allindiantensile.png" alt="All Indian Tensile B2B Lead Gen" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>Architect & Commercial Developer Quote Request Funnel:</strong> High-precision B2B search ads capturing project planners and architects looking for commercial tensile roofing specifications.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Search Strategy</span>
+                                <span class="ad-spec-val">Exact Match High-Intent Specs</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Audience Focus</span>
+                                <span class="ad-spec-val">Architects & Infra Contractors</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Lead Pipeline</span>
+                                <span class="ad-spec-val">Technical Quote Estimation</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">+210% Qualified B2B Quotes</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">B2B Commercial Lead Acquisition</span>
+                            <a href="https://allindiantensile.in/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 7: Orbit & AgentTrace -->
+                <article class="ad-card" data-ad-type="saas-growth video-awareness">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Orbit / AgentTrace</h3>
+                            <span class="ad-industry">Developer Tools & AI SaaS</span>
+                        </div>
+                        <span class="ad-type-badge saas">SaaS Acquisition</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">LinkedIn Sponsored</span>
+                            <span class="ad-platform-tag">X / Twitter Ads</span>
+                            <span class="ad-platform-tag">Interactive Demo</span>
+                        </div>
+                        <div class="ad-highlight-chip">$14 Cost / Signup</div>
+                        <div class="ad-video-play" title="Preview video creative">▶</div>
+                        <img src="images/orbit.png" alt="Orbit SaaS Acquisition Ads" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>Feature-Spotlight Screencasts & Interactive Demo Hooks:</strong> High-density developer and operator screencasts showcasing real-time observability dashboards and tracing logs.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Creative Format</span>
+                                <span class="ad-spec-val">UI Motion Clip & Dark Demo</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Target Audience</span>
+                                <span class="ad-spec-val">Engineers & Tech Operators</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Conversion Goal</span>
+                                <span class="ad-spec-val">Direct Freemium Signup</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">18% Trial Activation</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">Product-Led Growth (PLG) Acquisition</span>
+                            <a href="https://orbit.forion.dev/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Ad Card 8: Luxova -->
+                <article class="ad-card" data-ad-type="ecommerce-roas">
+                    <div class="ad-card-header">
+                        <div class="ad-card-brand">
+                            <h3>Luxova</h3>
+                            <span class="ad-industry">Luxury Lifestyle & D2C</span>
+                        </div>
+                        <span class="ad-type-badge ecommerce">Ecommerce ROAS</span>
+                    </div>
+                    <div class="ad-visual-wrap">
+                        <div class="ad-platform-overlay">
+                            <span class="ad-platform-tag">Meta Dynamic Ads</span>
+                            <span class="ad-platform-tag">Google Shopping</span>
+                            <span class="ad-platform-tag">Conversion Funnel</span>
+                        </div>
+                        <div class="ad-highlight-chip">4.6x Return On Ad Spend</div>
+                        <img src="images/luxova.png" alt="Luxova Luxury D2C Ads" class="ad-visual-img">
+                    </div>
+                    <div class="ad-body">
+                        <p class="ad-concept"><strong>Elevated D2C Product Storytelling & High-AOV Funnel:</strong> Premium curated product showcases with frictionless mobile checkout optimization for discerning luxury shoppers.</p>
+                        <div class="ad-spec-grid">
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Ad Architecture</span>
+                                <span class="ad-spec-val">Collection Carousel + PMax</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Target Audience</span>
+                                <span class="ad-spec-val">High Net Worth D2C Buyers</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Strategy</span>
+                                <span class="ad-spec-val">Exclusive Drop Retargeting</span>
+                            </div>
+                            <div class="ad-spec-item">
+                                <span class="ad-spec-label">Key Metric</span>
+                                <span class="ad-spec-val metric-accent">36% Repeat Customer Rate</span>
+                            </div>
+                        </div>
+                        <div class="ad-card-footer">
+                            <span class="ad-funnel-tag">High-AOV Conversion & Scaling</span>
+                            <a href="https://luxova.in/" target="_blank" rel="noopener" class="ad-view-link">View Project <span>↗</span></a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -1716,9 +2437,12 @@
                     <p>Full-stack products, integrations and workflows that reduce manual work and create leverage.</p>
                 </div>
                 <div class="capability-item" data-image="images/scribble_seo_1786998385494.jpg"><span>05</span>
-                    <h3>SEO &<br><em>Growth</em></h3>
-                    <p>Technical foundations, search visibility, analytics and digital strategy connected to business
-                        outcomes.</p>
+                    <h3>SEO &<br><em>Organic Visibility</em></h3>
+                    <p>Technical foundations, search architecture, keyword authority and content strategy built for longevity.</p>
+                </div>
+                <div class="capability-item" data-image="images/scribble_ecommerce_1786998352200.jpg"><span>06</span>
+                    <h3>Paid Ads &<br><em>Performance</em></h3>
+                    <p>Video awareness campaigns, high-intent lead funnels, Meta/Google ROAS scaling, and creative strategy engineered for conversion.</p>
                 </div>
             </div>
         </section>
@@ -1771,6 +2495,8 @@
     <script>
         const glow = document.querySelector(".cursor-glow");
         window.addEventListener("pointermove", e => { if (glow) { glow.style.left = e.clientX + "px"; glow.style.top = e.clientY + "px" } });
+        
+        // Work section filters
         document.querySelectorAll(".filter").forEach(btn => btn.addEventListener("click", () => {
             document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
             btn.classList.add("active");
@@ -1780,6 +2506,18 @@
                 card.classList.toggle("hidden", filter !== "all" && !categories.includes(filter));
             });
         }));
+
+        // Paid Ads section filters
+        document.querySelectorAll(".ad-filter").forEach(btn => btn.addEventListener("click", () => {
+            document.querySelectorAll(".ad-filter").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            const filter = btn.dataset.adFilter;
+            document.querySelectorAll(".ad-card").forEach(card => {
+                const types = card.dataset.adType || "";
+                card.classList.toggle("hidden", filter !== "all" && !types.includes(filter));
+            });
+        }));
+
         document.getElementById("year").textContent = new Date().getFullYear();
         const toggle = document.querySelector(".menu-toggle");
         if (toggle) toggle.addEventListener("click", () => { const open = toggle.getAttribute("aria-expanded") === "true"; toggle.setAttribute("aria-expanded", String(!open)); document.body.classList.toggle("menu-open", !open); });
